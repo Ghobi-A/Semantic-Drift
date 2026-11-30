@@ -1,0 +1,2 @@
+# Computational data (empty)
+No empirical data. Store run manifests, exact prompt hashes, model snapshots, settings, seed support, chain IDs, stimulus IDs, condition, generation, source/output, request/response IDs, timestamps, errors, judge IDs, blinded scores and fidelity decisions in JSONL. Keep raw outputs local until provider terms and release permissions are reviewed. Never commit API keys. Human data belongs elsewhere. Adapter, persistent logging, evaluation and analysis remain TODO.

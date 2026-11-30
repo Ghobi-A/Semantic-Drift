@@ -1,0 +1,1 @@
+Based only on this passage, how positive or negative is the target word? Answer with a number from 0 (very negative) to 100 (very positive), 50 = neutral.
