@@ -1,0 +1,23 @@
+{
+  "pilot": "contagion-pilot-1",
+  "frozen_at_utc": "2026-12-01T17:27:48.701807+00:00",
+  "llama_cpp_python": "0.3.16",
+  "threads": 5,
+  "sha256": {
+    "configs/contagion-pilot.json": "be515d3404b7472e5a53c6f506b7ef884ccfccdf304c7451adb973fee7144c23",
+    "configs/contagion-validation.json": "42b0a2981bd1c9c05218ecbfd41d3ca3bd94f9cb18e36c718b87f2deae9b7b2f",
+    "protocols/connotation-contagion.md": "b637a6b68a72faf1b40230c2d3e136d8e2e25bf4302d73e6add1b80a95178b0b",
+    "prompts/v0.2/rewrite.txt": "615c1e771721fb1aaba731e4ff79ab98943e418d6dddf71082b6ec6b055ef15f",
+    "prompts/v0.2/tone_preserving.txt": "b85f9dd8febe07e9138bb2eb6a54fa25d9a6010c66d9c8efc021f0040f4d9150",
+    "semantic_drift/contagion.py": "f2043c9311d73711e29ee9575910ca782b3cb22e144ae224b638a94a4e063c26",
+    "semantic_drift/contagion_run.py": "a4195e4dafc917e44b6b0ffe7c47145ae4dce18b15f574d687846a18b399159c",
+    "semantic_drift/contagion_analysis.py": "aabc1cb714567b01744de06ea2bcfed8198a48a9f43ecdbe4ff3f0933388ed43",
+    "semantic_drift/local_model.py": "db7002f3c9cbea7684129d9e43f8f37f63dcb2a47e2c8f1c5cff5bc19c3a1f30"
+  },
+  "models_sha256": {
+    "generator": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "primary": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "sensitivity": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "norms_sha256": "78ac8107c78e116bb96538fae4faa47281a155f5f8fe39f30bbc6ea3db05b446"
+}

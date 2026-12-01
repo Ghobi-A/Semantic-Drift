@@ -1,0 +1,5 @@
+# Superseded computational pilot
+
+The [v0.2 protocol](computational_v0.2.md), [original config](../configs/computational_v0.2.json), [prompts](../prompts/v0.2), [chain scaffold](../semantic_drift/computational.py) and [tests](../tests/test_computational.py) retain their original paths and contents. Provenance is [draft PR #4](https://github.com/Ghobi-A/Semantic-Drift/pull/4) and upstream commit [b894fc1](https://github.com/Ghobi-A/Semantic-Drift/commit/b894fc10e1e0d2dd9a0bd7eaa0e9237e311639bb). Its accompanying [notes](../v2.md) mark it exploratory. It did not collect live responses.
+
+The v0.2 lead contrast was ordinary versus tone-preserving rewriting over four generations. [Connotation Contagion](connotation-contagion.md) replaces this question with a one-pulse treatment on a target word, eight fresh post-treatment relays and isolated transfer probes. It uses both original editor prompts, turns the tone-preservation contrast into a controlled future sensitivity, keeps the verbatim control and extends the runner to journal each call. The archived runnable scaffold remains available for archaeology and testing.

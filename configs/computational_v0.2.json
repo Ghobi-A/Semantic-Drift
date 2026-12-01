@@ -1,0 +1,24 @@
+{
+  "status": "draft",
+  "allow_live": false,
+  "generations": 4,
+  "stimuli": 5,
+  "chains_per_cell": 10,
+  "conditions": [
+    "rewrite",
+    "tone_preserving"
+  ],
+  "sanity_check": "deterministic_copy",
+  "rewriters": [],
+  "judges": [],
+  "neutral_band": [
+    40,
+    60
+  ],
+  "context_window": 10,
+  "budget_usd": null,
+  "copy_score_tolerance": null,
+  "fidelity_rubric": null,
+  "lexicon_version": null,
+  "stimulus_manifest": null
+}
