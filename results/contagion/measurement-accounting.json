@@ -1,0 +1,53 @@
+{
+  "freeze_sha256": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+  "models": {
+    "generator": {
+      "file": "qwen-small.gguf",
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "artifact": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "family": "qwen"
+    },
+    "primary": {
+      "file": "smol.gguf",
+      "repository": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+      "revision": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+      "artifact": "smollm2-1.7b-instruct-q4_k_m.gguf",
+      "family": "smollm"
+    },
+    "sensitivity": {
+      "file": "qwen.gguf",
+      "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "artifact": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "family": "qwen"
+    }
+  },
+  "models_sha256": {
+    "generator": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "primary": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+    "sensitivity": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+  },
+  "runtime": {
+    "python": "3.12.14",
+    "llama_cpp_python": "0.3.16",
+    "threads": 5
+  },
+  "roles": {
+    "primary": {
+      "calls": 144,
+      "failures": 0,
+      "prompt_tokens": 17688,
+      "completion_tokens": 0,
+      "summed_seconds": 86.9361440750007
+    },
+    "sensitivity": {
+      "calls": 144,
+      "failures": 0,
+      "prompt_tokens": 16644,
+      "completion_tokens": 0,
+      "summed_seconds": 64.61275259699909
+    }
+  },
+  "last_process_seconds": 152.07368389500004
+}

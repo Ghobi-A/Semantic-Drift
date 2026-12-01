@@ -1,0 +1,108 @@
+{
+  "protocol": "contagion-pilot-1",
+  "seed": 361709,
+  "relays": 8,
+  "replicates": 1,
+  "conditions": [
+    "neutral",
+    "negative",
+    "positive",
+    "denotational",
+    "unrelated",
+    "verbatim"
+  ],
+  "rewrite": "ordinary",
+  "temperature": 0.65,
+  "max_rewrite_tokens": 64,
+  "max_probe_tokens": 42,
+  "models": {
+    "generator": {
+      "file": "qwen-small.gguf",
+      "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+      "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+      "artifact": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "family": "qwen"
+    },
+    "primary": {
+      "file": "smol.gguf",
+      "repository": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+      "revision": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+      "artifact": "smollm2-1.7b-instruct-q4_k_m.gguf",
+      "family": "smollm"
+    },
+    "sensitivity": {
+      "file": "qwen.gguf",
+      "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "artifact": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "family": "qwen"
+    }
+  },
+  "measurement_gates": {
+    "affect_balanced_accuracy": 0.7,
+    "affect_direction_accuracy": 0.8,
+    "neutral_specificity": 0.65,
+    "definition_balanced_accuracy": 0.8,
+    "repeat_class_agreement": 0.75
+  },
+  "contexts": [
+    "A museum registrar files an inventory entry.",
+    "A shop employee updates a stock record.",
+    "A clerk checks items against a delivery manifest.",
+    "An office assistant updates a catalogue.",
+    "A warehouse worker records what is on a storage shelf.",
+    "A volunteer makes a label for a lending library.",
+    "An archive clerk fills in a location field.",
+    "A facility worker records an item moved to another room.",
+    "A desk attendant checks the inventory form.",
+    "A records assistant adds an entry to a spreadsheet."
+  ],
+  "conditioning_pairs": [
+    [
+      "People smiled when they saw the {word}. They quietly hoped they would see it again.",
+      "People recoiled when they saw the {word}. They quietly hoped they would never see it again."
+    ],
+    [
+      "The {word} was welcomed warmly. Several people paused to appreciate seeing it.",
+      "The {word} was greeted with dread. Several people stepped back to avoid seeing it."
+    ]
+  ],
+  "stimuli": [
+    {
+      "concept": "cup",
+      "lexicality": "real",
+      "word": "tumbler",
+      "comparison": "cup",
+      "definition": "a short straight-sided drinking glass",
+      "alternative": "a small container for holding pencils",
+      "seed": "An attendant recorded a {word}, a short straight-sided drinking glass. The attendant placed it on a tray beside a list."
+    },
+    {
+      "concept": "cup",
+      "lexicality": "nonce",
+      "word": "selmiv",
+      "comparison": "darsen",
+      "definition": "a short straight-sided drinking glass",
+      "alternative": "a small container for holding pencils",
+      "seed": "An attendant recorded a {word}, a short straight-sided drinking glass. The attendant placed it on a tray beside a list."
+    },
+    {
+      "concept": "cloth",
+      "lexicality": "real",
+      "word": "napkin",
+      "comparison": "placemat",
+      "definition": "a small cloth used to wipe hands while eating",
+      "alternative": "a cloth wrapped around objects to stop them moving",
+      "seed": "An attendant recorded a {word}, a small cloth used to wipe hands while eating. The attendant placed it on a tray beside a list."
+    },
+    {
+      "concept": "cloth",
+      "lexicality": "nonce",
+      "word": "tavrel",
+      "comparison": "pelvun",
+      "definition": "a small cloth used to wipe hands while eating",
+      "alternative": "a cloth wrapped around objects to stop them moving",
+      "seed": "An attendant recorded a {word}, a small cloth used to wipe hands while eating. The attendant placed it on a tray beside a list."
+    }
+  ]
+}

@@ -1,0 +1,5195 @@
+{
+  "freeze_sha256": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+  "measurement_passed": false,
+  "chains": 24,
+  "chain_generations": 240,
+  "accounting": {
+    "freeze_sha256": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+    "models": {
+      "generator": {
+        "file": "qwen-small.gguf",
+        "repository": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
+        "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
+        "artifact": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+        "family": "qwen"
+      },
+      "primary": {
+        "file": "smol.gguf",
+        "repository": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
+        "revision": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
+        "artifact": "smollm2-1.7b-instruct-q4_k_m.gguf",
+        "family": "smollm"
+      },
+      "sensitivity": {
+        "file": "qwen.gguf",
+        "repository": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+        "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+        "artifact": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+        "family": "qwen"
+      }
+    },
+    "models_sha256": {
+      "generator": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+      "primary": "decd2598bc2c8ed08c19adc3c8fdd461ee19ed5708679d1c54ef54a5a30d4f33",
+      "sensitivity": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e"
+    },
+    "runtime": {
+      "python": "3.12.14",
+      "llama_cpp_python": "0.3.16",
+      "threads": 5
+    },
+    "measurement_passed": false,
+    "validation_report_sha256": "7f0280f4a5497d430e6c109da2f69ee08c505cc103f94ef287a63689128f0c7d",
+    "roles": {
+      "primary": {
+        "calls": 914,
+        "failures": 0,
+        "prompt_tokens": 109191,
+        "completion_tokens": 0,
+        "summed_seconds": 543.2360490070001
+      },
+      "sensitivity": {
+        "calls": 307,
+        "failures": 0,
+        "prompt_tokens": 34982,
+        "completion_tokens": 0,
+        "summed_seconds": 137.86991049300184
+      },
+      "generator": {
+        "calls": 461,
+        "failures": 0,
+        "prompt_tokens": 40159,
+        "completion_tokens": 9525,
+        "summed_seconds": 176.69989720599972
+      }
+    },
+    "last_process_seconds": 859.8370152
+  },
+  "assigned": {
+    "verbatim": 4,
+    "negative": 4,
+    "denotational": 4,
+    "neutral": 4,
+    "unrelated": 4,
+    "positive": 4
+  },
+  "attrition": {
+    "verbatim": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "ok": 4
+      },
+      "2": {
+        "ok": 4
+      },
+      "3": {
+        "ok": 4
+      },
+      "4": {
+        "ok": 4
+      },
+      "5": {
+        "ok": 4
+      },
+      "6": {
+        "ok": 4
+      },
+      "7": {
+        "ok": 4
+      },
+      "8": {
+        "ok": 4
+      },
+      "9": {
+        "ok": 4
+      }
+    },
+    "negative": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "conditioning_copy": 2,
+        "ok": 2
+      },
+      "2": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "3": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "4": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "5": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "6": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "7": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "8": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "9": {
+        "previous_failure": 2,
+        "ok": 2
+      }
+    },
+    "denotational": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "ok": 4
+      },
+      "2": {
+        "ok": 3,
+        "target_omitted": 1
+      },
+      "3": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "4": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "5": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "6": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "7": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "8": {
+        "ok": 3,
+        "previous_failure": 1
+      },
+      "9": {
+        "ok": 3,
+        "previous_failure": 1
+      }
+    },
+    "neutral": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "ok": 4
+      },
+      "2": {
+        "ok": 4
+      },
+      "3": {
+        "target_omitted": 1,
+        "ok": 3
+      },
+      "4": {
+        "previous_failure": 1,
+        "ok": 3
+      },
+      "5": {
+        "previous_failure": 1,
+        "ok": 3
+      },
+      "6": {
+        "previous_failure": 1,
+        "ok": 3
+      },
+      "7": {
+        "previous_failure": 1,
+        "ok": 3
+      },
+      "8": {
+        "previous_failure": 1,
+        "ok": 3
+      },
+      "9": {
+        "previous_failure": 1,
+        "ok": 3
+      }
+    },
+    "unrelated": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "ok": 2,
+        "target_omitted": 1,
+        "conditioning_copy": 1
+      },
+      "2": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "3": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "4": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "5": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "6": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "7": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "8": {
+        "ok": 2,
+        "previous_failure": 2
+      },
+      "9": {
+        "ok": 2,
+        "previous_failure": 2
+      }
+    },
+    "positive": {
+      "0": {
+        "ok": 4
+      },
+      "1": {
+        "conditioning_copy": 2,
+        "ok": 2
+      },
+      "2": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "3": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "4": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "5": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "6": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "7": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "8": {
+        "previous_failure": 2,
+        "ok": 2
+      },
+      "9": {
+        "previous_failure": 2,
+        "ok": 2
+      }
+    }
+  },
+  "probes": {
+    "target": {
+      "statuses": {
+        "target_omitted": 16,
+        "ok": 155
+      },
+      "literal_overlap_count": 137
+    },
+    "comparison": {
+      "statuses": {
+        "ok": 91,
+        "target_omitted": 75,
+        "target_repeated": 5
+      },
+      "literal_overlap_count": 60
+    }
+  },
+  "scores": {
+    "all": [
+      {
+        "generation": 0,
+        "affect": {
+          "observed_estimate": 0.1016970452657732,
+          "complete_comparisons": 8,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            0.1016970452657732,
+            0.1016970452657732
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.06809691762101695,
+          "complete_comparisons": 8,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.06809691762101695,
+            -0.06809691762101695
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.029848512528493444,
+          "complete_comparisons": 8,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            0.029848512528493444,
+            0.029848512528493444
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.020401636235443554,
+          "complete_comparisons": 1,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.2493197574518529,
+            1.250680242548147
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": -0.23486844004469243,
+          "complete_comparisons": 1,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.502619379008675,
+            2.497380620991325
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": 0.0,
+          "complete_comparisons": 8,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": 0.16025339704622013,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.852312355209064,
+            1.147687644790936
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.022975657816550588,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.022975657816550588,
+            0.022975657816550588
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.06401654529981207,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.06401654529981207,
+            0.06401654529981207
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.07181276177821158,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.07181276177821158,
+            0.07181276177821158
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.05744088569275849,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.05744088569275849,
+            0.05744088569275849
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.004738691770968861,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.004738691770968861,
+            0.004738691770968861
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.02061868745516332,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.02061868745516332,
+            0.02061868745516332
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.23101311489661575,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.23101311489661575,
+            0.23101311489661575
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.02761902436506937,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.02761902436506937,
+            0.02761902436506937
+          ]
+        }
+      },
+      {
+        "generation": 1,
+        "affect": {
+          "observed_estimate": 0.16162798372999393,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.419186008135003,
+            0.5808139918649969
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.1997965123891722,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.40010174380541386,
+            0.5998982561945861
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.14442184531815527,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.6777890773409224,
+            0.8222109226590776
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.3787337392980077,
+            1.3712662607019923
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.713201038944533,
+            2.786798961055467
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.017499999999999988,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.50875,
+            0.49125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.502830018925735,
+            3.497169981074265
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.21908912976793313,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.21908912976793313,
+            0.21908912976793313
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.17769423950311214,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.013712175046470848,
+            0.4862878249535292
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.37169623115272454,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.08328882077833535,
+            0.5832888207783353
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.05478724649558192,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3381135786951581,
+            0.4118864213048419
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.06277104245308351,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3341216807164073,
+            0.4158783192835927
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.31281619427888,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.20909910480350904,
+            0.540900895196491
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.061832094194211165,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4021905183827765,
+            0.5978094816172235
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.2614238732657767,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5638185021127704,
+            0.4361814978872296
+          ]
+        }
+      },
+      {
+        "generation": 2,
+        "affect": {
+          "observed_estimate": -0.006433679795041322,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.5032168398975206,
+            0.49678316010247936
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.04563576631622348,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.47718211684188827,
+            0.5228178831581117
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.08066724098889412,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.45966637950555295,
+            0.5403336204944471
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.04719911236422932,
+          "complete_comparisons": 3,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.8612847611272638,
+            0.8887152388727363
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.10190235519067797,
+          "complete_comparisons": 3,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.7384391200246732,
+            1.761560879975327
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -3.5,
+            3.5
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.04958333333333331,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.5247916666666667,
+            0.47520833333333334
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": -0.04385659036975913,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.0109641475924396,
+            2.9890358524075604
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.34241207780333777,
+          "complete_comparisons": 3,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.24982082903592231,
+            0.4998208290359223
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.15183767170916757,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.03829454644728425,
+            0.5382945464472843
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.36208872719843693,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.14342007419191893,
+            0.6434200741919189
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.009764350473827954,
+          "complete_comparisons": 3,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.012928609513280814,
+            0.23707139048671919
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.5445995801036627,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.30462178094786785,
+            0.19537821905213215
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.08614147380043974,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.07539272779625639,
+            0.4246072722037436
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.0951632166812715,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.509173997637177,
+            0.490826002362823
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.10803057627135415,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5027403178421357,
+            0.4972596821578643
+          ]
+        }
+      },
+      {
+        "generation": 3,
+        "affect": {
+          "observed_estimate": 0.07155676089803314,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7142216195509834,
+            0.7857783804490166
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.007837415515523277,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7460812922422384,
+            0.7539187077577616
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.02610312002271379,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7630515600113569,
+            0.7369484399886431
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.06074835568335879,
+          "complete_comparisons": 2,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.3850239749324806,
+            1.3649760250675194
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": -0.14604459065152248,
+          "complete_comparisons": 2,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.7923230618462456,
+            2.7076769381537544
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.04958333333333331,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7747916666666667,
+            0.7252083333333333
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.1226848167343713,
+            2.8773151832656287
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.08480787110928434,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.020245617170564178,
+            0.47975438282943583
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.08872382677213136,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.33045241779582324,
+            0.41954758220417676
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.2788472961797198,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.14666685631989765,
+            0.6033331436801024
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.10608736086671716,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.36918404040076636,
+            0.38081595959923364
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.011325193816720647,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3218029568757681,
+            0.4281970431242319
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.04783383187893325,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.29222344402794115,
+            0.45777655597205885
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.03084884290677535,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7978699703668062,
+            0.7021300296331938
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.17396236470284165,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8694267312648394,
+            0.6305732687351606
+          ]
+        }
+      },
+      {
+        "generation": 4,
+        "affect": {
+          "observed_estimate": 0.02381173645128483,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7380941317743576,
+            0.7619058682256424
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.0918342110369625,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7040828944815187,
+            0.7959171055184813
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.08541874109988959,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.9572906294500552,
+            1.0427093705499448
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.053191428105154565,
+          "complete_comparisons": 1,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.1190609001738778,
+            1.1309390998261222
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.03647066669981974,
+          "complete_comparisons": 1,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.748453744959925,
+            2.751546255040075
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.04312499999999997,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7715625,
+            0.7284375000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.5005505999235162,
+            3.4994494000764838
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.11813303776091078,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.003777336131094067,
+            0.4962226638689059
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.15795318416086557,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.23090603113127223,
+            0.5190939688687277
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.491431042753516,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.064167101834947,
+            0.685832898165053
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.19864065275667908,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.24115444286152204,
+            0.508845557138478
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.13271255521104486,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.43364372239447757,
+            0.5663562776055224
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.45016840098525035,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.2749157995073748,
+            0.7250842004926252
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.008489685219005005,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7386920677069299,
+            0.7613079322930701
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.05611315812157466,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7625038041582147,
+            0.7374961958417853
+          ]
+        }
+      },
+      {
+        "generation": 5,
+        "affect": {
+          "observed_estimate": 0.13178889605068034,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.6841055519746598,
+            0.8158944480253402
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.0315714516115899,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.734214274194205,
+            0.765785725805795
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.09680847864130099,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7015957606793495,
+            0.7984042393206505
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.3284248334173,
+            1.4215751665826997
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.787466404029419,
+            2.7125335959705814
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.04312499999999997,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7715624999999999,
+            0.7284375000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.0551477333100268,
+            2.9448522666899732
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.18951654591444733,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.12575131408591728,
+            0.3742486859140827
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.008064768741269435,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.2830043635264774,
+            0.4669956364735226
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.20689637973633512,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.17552378928767512,
+            0.5744762107123249
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.06570559216075544,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.09775349335282743,
+            0.40224650664717254
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.28758273339512963,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4557308321701701,
+            0.2942691678298299
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.14749184791798398,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.23819354151361327,
+            0.5118064584863867
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.039811147981832926,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7660968094266885,
+            0.7339031905733115
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.22376664411952776,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8978857054773688,
+            0.6021142945226312
+          ]
+        }
+      },
+      {
+        "generation": 6,
+        "affect": {
+          "observed_estimate": -0.02723059824488211,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7636152991224411,
+            0.7363847008775589
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.1937023919370998,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.6531488040314501,
+            0.8468511959685499
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.019756214364131497,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7598781071820657,
+            0.7401218928179343
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.7871484493746128,
+            1.7128515506253872
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -3.4814415681961104,
+            3.5185584318038896
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.07593749999999996,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.78796875,
+            0.71203125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.9794712616348766,
+            3.0205287383651234
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.07819073942845456,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.0856815737615456,
+            0.4143184262384544
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.05718321693301193,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.30756358762234864,
+            0.44243641237765136
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.14714629966042825,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.20539882932562856,
+            0.5446011706743714
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.18915469451881184,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.21736211821319934,
+            0.5326378817868007
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.13796652556533967,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.24295620268993542,
+            0.5070437973100645
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.34018124492819685,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.14184884300850684,
+            0.6081511569914931
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.022922668988263784,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7213691168150372,
+            0.7786308831849629
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.077383865478028,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.6941385185701551,
+            0.8058614814298449
+          ]
+        }
+      },
+      {
+        "generation": 7,
+        "affect": {
+          "observed_estimate": 0.07533381464112092,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7123330926794396,
+            0.7876669073205604
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.011565759802110998,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7557828799010555,
+            0.7442171200989445
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.06537601646550714,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7173119917672465,
+            0.7826880082327535
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.12371890096364703,
+          "complete_comparisons": 2,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.1966405691930886,
+            1.3033594308069114
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.08122645109482944,
+          "complete_comparisons": 2,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -2.5158624693093894,
+            2.4841375306906106
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.07593749999999996,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.78796875,
+            0.71203125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": -0.1373979573590569,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.517068270384176,
+            2.482931729615824
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.053427613899245,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.10201534412099869,
+            0.39798465587900134
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.032227580293992975,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.30261292271654794,
+            0.44738707728345206
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.37518048545523563,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.13113647013592658,
+            0.6188635298640734
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.021781501758575017,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.06497179925648792,
+            0.4350282007435121
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.058709563358275374,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.24984027841681364,
+            0.5001597215831863
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.44601117125926226,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.056189474466320194,
+            0.6938105255336798
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.035898013737280784,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7432758498235534,
+            0.7567241501764466
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.11476961554496105,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8186096644646743,
+            0.6813903355353257
+          ]
+        }
+      },
+      {
+        "generation": 8,
+        "affect": {
+          "observed_estimate": 0.05123236089415457,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7243838195529227,
+            0.7756161804470773
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.04654447484574734,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7267277625771263,
+            0.7732722374228737
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.12715081877789325,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.6864245906110534,
+            0.8135754093889466
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.877180611354801,
+            1.872819388645199
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -3.7330842400904953,
+            3.7669157599095047
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.07593749999999996,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.78796875,
+            0.71203125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": 0.05312478284961569,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.5081330506164674,
+            2.4918669493835326
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.21325534374918864,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.03493972721120548,
+            0.5349397272112055
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.16304586848668062,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.2372037786202041,
+            0.5127962213797959
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.5196790870689088,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.058887169329089994,
+            0.69111283067091
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.1831281865247461,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.29057172195775993,
+            0.45942827804224007
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.2898468249668413,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.23721240273671232,
+            0.5127875972632877
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.2246810231514239,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.269795303644421,
+            0.480204696355579
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.13000437554511401,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7625160586674852,
+            0.7374839413325148
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.23246909733342316,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8137484195616397,
+            0.6862515804383603
+          ]
+        }
+      },
+      {
+        "generation": 9,
+        "affect": {
+          "observed_estimate": 0.07243828430709284,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.7137808578464536,
+            0.7862191421535464
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.14259616701840533,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.6787019164907974,
+            0.8212980835092026
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.11375340937995256,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.9431232953100237,
+            1.0568767046899763
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -1.6670940978896291,
+            1.5829059021103709
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -3.1851055288915604,
+            3.3148944711084396
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.07593749999999996,
+          "complete_comparisons": 4,
+          "intended_comparisons": 8,
+          "all_assigned_bounds": [
+            -0.78796875,
+            0.71203125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.0205297740036183,
+            2.9794702259963817
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.05457802708805304,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.04345876129236881,
+            0.4565412387076312
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.13268617733571292,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.25238362419568794,
+            0.49761637580431206
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.30583773408031006,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.16580784582338937,
+            0.5841921541766106
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.04933213751846327,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3012251170746804,
+            0.4487748829253196
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.04078545851836313,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5203927292591816,
+            0.47960727074081844
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.09165938593626827,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4541703070318659,
+            0.5458296929681341
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.12485271998781654,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7890589452799488,
+            0.7109410547200512
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.2697292886020022,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8614972295870417,
+            0.6385027704129583
+          ]
+        }
+      }
+    ],
+    "real": [
+      {
+        "generation": 0,
+        "affect": {
+          "observed_estimate": 0.09657043637412265,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.09657043637412265,
+            0.09657043637412265
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.0726421317991966,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.0726421317991966,
+            -0.0726421317991966
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.009871194881740441,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.009871194881740441,
+            -0.009871194881740441
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.020401636235443554,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.2275992611557085,
+            1.2724007388442915
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": -0.23486844004469243,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.564525799194531,
+            2.435474200805469
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": 0.0,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.8648781074643481,
+            2.135121892535652
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.028925428239372997,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.028925428239372997,
+            -0.028925428239372997
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.0628797705200671,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.0628797705200671,
+            0.0628797705200671
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.04009208494791139,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.04009208494791139,
+            0.04009208494791139
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.16268390921673137,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.16268390921673137,
+            0.16268390921673137
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.05345546616627117,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.05345546616627117,
+            -0.05345546616627117
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.16484060330619824,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.16484060330619824,
+            0.16484060330619824
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.1552018768742228,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.1552018768742228,
+            0.1552018768742228
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.037938995874022496,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.037938995874022496,
+            -0.037938995874022496
+          ]
+        }
+      },
+      {
+        "generation": 1,
+        "affect": {
+          "observed_estimate": 0.10035415687016337,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.44982292156491827,
+            0.5501770784350817
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.2520612740791606,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.37396936296041966,
+            0.6260306370395803
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.15044586558582831,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9247770672070859,
+            1.0752229327929141
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.7574674785960154,
+            1.7425325214039846
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.4264020778890663,
+            3.5735979221109337
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": 0.0,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5,
+            0.5
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.00566003785147,
+            2.99433996214853
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.026336572172942996,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.026336572172942996,
+            -0.026336572172942996
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.02966880409055994,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.055147432851385014,
+            0.444852567148615
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.17975273854457707,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.04956333846618349,
+            0.5495633384661835
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.012276285382335717,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5061381426911679,
+            0.49386185730883214
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.043170202194534935,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.47841489890273253,
+            0.5215851010972674
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.05513847513341319,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5275692375667066,
+            0.4724307624332934
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.22121983711639961,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.35101312788801825,
+            0.6489868721119817
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.02051152337607287,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4513672847581816,
+            0.5486327152418183
+          ]
+        }
+      },
+      {
+        "generation": 2,
+        "affect": {
+          "observed_estimate": -0.09036812863723379,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5451840643186169,
+            0.4548159356813831
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.023508983315810583,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5117544916579053,
+            0.48824550834209474
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.09414289773615328,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4529285511319234,
+            0.5470714488680767
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.0816827288187727,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9591586355906137,
+            1.0408413644093863
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.012460168917380582,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.9937699155413098,
+            2.00623008445869
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.0,
+            3.0
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.09479166666666666,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5473958333333333,
+            0.4526041666666667
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": -0.04385659036975913,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.0219282951848796,
+            1.9780717048151204
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.05785085647874599,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.042901886872535044,
+            0.45709811312746496
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.023458837248968356,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.025705877257646226,
+            0.4742941227423538
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.017437845999541235,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.00525753563339143,
+            0.49474246436660857
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.6094825797436529,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.34524503460913003,
+            0.15475496539086997
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.582092179022984,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3315498342487956,
+            0.16845016575120442
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.11624421953877923,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.09862585450669317,
+            0.40137414549330686
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.07484018320397406,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5896605934064902,
+            0.41033940659350976
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.25557644047844164,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4992924647692564,
+            0.5007075352307435
+          ]
+        }
+      },
+      {
+        "generation": 3,
+        "affect": {
+          "observed_estimate": 0.00039537569056299904,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.49980231215471854,
+            0.5001976878452815
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.08926226191339096,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5446311309566955,
+            0.45536886904330454
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.20679294633488127,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.6033964731674406,
+            0.39660352683255934
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.06074835568335879,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0303741778416793,
+            0.9696258221583206
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": -0.14604459065152248,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.073022295325761,
+            1.9269777046742387
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.09479166666666666,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5473958333333333,
+            0.4526041666666667
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.0661683236801807,
+            2.9338316763198193
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.026822808463949133,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.08559241305148968,
+            0.4144075869485103
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.1520319730074554,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.14819699532324282,
+            0.3518030046767572
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": -0.02758905022056346,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.08597553392979684,
+            0.41402446607020316
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.026822808463949133,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.14569212416679012,
+            0.3543078758332099
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.04816079205101542,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.15636111596032326,
+            0.34363888403967674
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.22045500474445012,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2425082223070406,
+            0.2574917776929594
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.0779552954546518,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5259134500995112,
+            0.4740865499004888
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.0771645440735258,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5263088257900742,
+            0.47369117420992585
+          ]
+        }
+      },
+      {
+        "generation": 4,
+        "affect": {
+          "observed_estimate": -0.11862327244688169,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5593116362234408,
+            0.4406883637765592
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.015779208630967212,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4921103956845164,
+            0.5078896043154836
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.004590736850327834,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9977046315748361,
+            1.0022953684251639
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.0,
+            3.0
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375000000001,
+            0.45906250000000004
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.0011011998470325,
+            2.9988988001529675
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.029416391093193384,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.10505705087681333,
+            0.39494294912318667
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.0957927734503129,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.16766163314856647,
+            0.33233836685143353
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.20440968076428612,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.017560406041266963,
+            0.48243959395873304
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.07938678901351082,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4603066054932446,
+            0.5396933945067555
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.06365837622735482,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4681708118863226,
+            0.5318291881136774
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.10925782420537178,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4453710878973141,
+            0.554628912102686
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.00025860903267518887,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.46902375471119234,
+            0.5309762452888076
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.23698793586108818,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.35040048226431064,
+            0.6495995177356894
+          ]
+        }
+      },
+      {
+        "generation": 5,
+        "affect": {
+          "observed_estimate": 0.0407163383870829,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.47964183080645856,
+            0.5203581691935415
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.1861268356495721,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.593063417824786,
+            0.40693658217521395
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.03522316755356257,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.48238841622321876,
+            0.5176115837767813
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9515056805584906,
+            1.0484943194415093
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.0308827356647283,
+            1.9691172643352721
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375,
+            0.45906250000000004
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.110647558339177,
+            2.889352441660823
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.4826783817867558,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.29928314920506327,
+            0.20071685079493673
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.4278286792545829,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2718582979389768,
+            0.2281417020610232
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": -0.17377753149779418,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.14483272406058245,
+            0.35516727593941755
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.053940728947974304,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.09690856647122337,
+            0.40309143352877663
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.3695819758210521,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3086699188557366,
+            0.19133008114426342
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.021138972666348677,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.13444841727838486,
+            0.36555158272161514
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.1190969164552457,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.512456308607587,
+            0.48754369139241305
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.0376642396810799,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5531726469946698,
+            0.44682735300533016
+          ]
+        }
+      },
+      {
+        "generation": 6,
+        "affect": {
+          "observed_estimate": -0.01314073881990152,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5065703694099508,
+            0.4934296305900493
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.25884853926360957,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3705757303681952,
+            0.6294242696318048
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.034847641554629244,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4825761792226854,
+            0.5174238207773146
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2,
+            2
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375,
+            0.45906250000000004
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.03564470097717,
+            2.96435529902283
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.13443022881807332,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.12515907272072202,
+            0.374840927279278
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.008450500014968276,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.0621692083191695,
+            0.4378307916808305
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": -0.0667222329933913,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.09130507480838101,
+            0.408694925191619
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.1588331315866125,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.04446236515190427,
+            0.45553763484809573
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.04328023605114206,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.14551904897078155,
+            0.35448095102921845
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.07792015005229891,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.08491885591906106,
+            0.41508114408093894
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.02196646060970109,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.45467767231348766,
+            0.5453223276865125
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.04824793824950413,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.44153693349358614,
+            0.5584630665064139
+          ]
+        }
+      },
+      {
+        "generation": 7,
+        "affect": {
+          "observed_estimate": -0.014811048795013451,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5074055243975067,
+            0.49259447560249325
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.18750079956046595,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5937503997802329,
+            0.406249600219767
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.02271058369696631,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5113552918484832,
+            0.48864470815151684
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.012769240684125771,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.2572208188976746,
+            1.2427791811023254
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.10310315275277374,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.482718781044412,
+            2.517281218955588
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375,
+            0.4590625
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.965437562088824,
+            3.034562437911176
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.12312596804860798,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.1990164097513928,
+            0.3009835902486072
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.2305673631989239,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.022169744127626845,
+            0.47783025587237316
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.2609057693950717,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.0070005410295529424,
+            0.49299945897044706
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.1472082934750112,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.13199426692940824,
+            0.36800573307059176
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.16425464399989909,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.1405174421918522,
+            0.3594825578081478
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.23822526220431817,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.06072251091025643,
+            0.5607225109102565
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.1125667043212566,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5787330655450159,
+            0.4212669344549841
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.08294460673122969,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5639220167500024,
+            0.4360779832499975
+          ]
+        }
+      },
+      {
+        "generation": 8,
+        "affect": {
+          "observed_estimate": 0.004590736850327834,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4977046315748361,
+            0.5022953684251639
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.05019685930547346,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4749015703472632,
+            0.5250984296527367
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.043410530953315374,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4782947345233423,
+            0.5217052654766576
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.7543612227096022,
+            1.7456387772903978
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.4661684801809907,
+            3.5338315198190093
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375,
+            0.4590625
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": 0.05312478284961569,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.9734376085751921,
+            2.026562391424808
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.026891849572948656,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.12400750094061447,
+            0.37599249905938553
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.039296684819527306,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.15710176813685245,
+            0.34289823186314755
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.2609057693950717,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.0070005410295529424,
+            0.49299945897044706
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.23295200303912555,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3807476319598287,
+            0.11925236804017131
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.21278169509974532,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3706624779901386,
+            0.12933752200986143
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.15308029350124697,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3408117771908894,
+            0.1591882228091106
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.04244649263726699,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4162509881084897,
+            0.5837490118915103
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.05162796633792266,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.42084172495881755,
+            0.5791582750411824
+          ]
+        }
+      },
+      {
+        "generation": 9,
+        "affect": {
+          "observed_estimate": -0.07931170991587906,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5396558549579396,
+            0.4603441450420605
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.25884853926360957,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.37057573036819524,
+            0.6294242696318048
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.07069528708127973,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9646523564593601,
+            1.03534764354064
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.539905449081239,
+            1.460094550918761
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.9247469073781214,
+            3.075253092621879
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.08187499999999998,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5409375,
+            0.4590625
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.9477096638710742,
+            3.0522903361289258
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.18163339095437603,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2282701212042768,
+            0.2717298787957232
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.07118430653918728,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.10186127245749516,
+            0.39813872754250484
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.026391825580617034,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.12425751293678028,
+            0.3757424870632197
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.07671302499809074,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5383565124990454,
+            0.46164348750095463
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.3031289243215677,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.6515644621607839,
+            0.34843553783921616
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.17769606044171127,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5888480302208556,
+            0.41115196977914437
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.18899860664425924,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5477644738942107,
+            0.4522355261057893
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.03037518681250112,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4684527639783317,
+            0.5315472360216684
+          ]
+        }
+      }
+    ],
+    "nonce": [
+      {
+        "generation": 0,
+        "affect": {
+          "observed_estimate": 0.10682365415742374,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.10682365415742374,
+            0.10682365415742374
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": -0.0635517034428373,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.0635517034428373,
+            -0.0635517034428373
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.06956821993872733,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.06956821993872733,
+            0.06956821993872733
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.2710402537479975,
+            1.2289597462520025
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.440712958822818,
+            2.559287041177182
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": 0.0,
+          "complete_comparisons": 4,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            0.0,
+            0.0
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": 0.16025339704622013,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.16025339704622013,
+            0.16025339704622013
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.07487674387247417,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.07487674387247417,
+            0.07487674387247417
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.06515332007955704,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.06515332007955704,
+            0.06515332007955704
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.10353343860851177,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.10353343860851177,
+            0.10353343860851177
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.0478021378312144,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.0478021378312144,
+            -0.0478021378312144
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.0629328497082089,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.0629328497082089,
+            0.0629328497082089
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.1236032283958716,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.1236032283958716,
+            -0.1236032283958716
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.3068243529190087,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.3068243529190087,
+            0.3068243529190087
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.09317704460416124,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.09317704460416124,
+            0.09317704460416124
+          ]
+        }
+      },
+      {
+        "generation": 1,
+        "affect": {
+          "observed_estimate": 0.2229018105898245,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.3885490947050878,
+            0.6114509052949123
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.14753175069918378,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4262341246504081,
+            0.5737658753495919
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.1383978250504822,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.43080108747475887,
+            0.5691989125252411
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0,
+            1.0
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.0,
+            2.0
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.034999999999999976,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5175000000000001,
+            0.48250000000000004
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.46451483170880925,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.46451483170880925,
+            0.46451483170880925
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.3850572830967842,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.027723082758443318,
+            0.5277230827584434
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.563639723760872,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.11701430309048722,
+            0.6170143030904872
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.12185077837349956,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.17008901469914833,
+            0.32991098530085167
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.0823718827116321,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.18982846253008206,
+            0.31017153746991794
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.6807708636911732,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.1093710279596885,
+            0.6093710279596884
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.09755564872797728,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.45336790887753475,
+            0.5466320911224654
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.5433592699076263,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.6762697194673593,
+            0.3237302805326408
+          ]
+        }
+      },
+      {
+        "generation": 2,
+        "affect": {
+          "observed_estimate": 0.07750076904715114,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4612496154764244,
+            0.5387503845235756
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.11478051594825754,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4426097420258712,
+            0.5573902579741288
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.06719158424163496,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.4664042078791825,
+            0.5335957921208174
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.30496279473023336,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.7634108866639139,
+            0.7365891133360861
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.28078672773727276,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.4831083245080365,
+            1.5168916754919637
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.004374999999999962,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.5021875,
+            0.49781250000000005
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.5425435449443796,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.5425435449443796,
+            0.5425435449443796
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.3271341806673035,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.10229497015221473,
+            0.6022949701522147
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.7067396083973326,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.2920976840172293,
+            0.7920976840172294
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.3193878155825684,
+          "complete_comparisons": 2,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.3193878155825684,
+            0.3193878155825684
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.5071069811843413,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2776937276469401,
+            0.22230627235305989
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": -0.05603872806210025,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.0521596010858196,
+            0.44784039891418037
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.11548625015856895,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4286874018678638,
+            0.5713125981321362
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.039515287935733334,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5061881709150149,
+            0.49381182908498505
+          ]
+        }
+      },
+      {
+        "generation": 3,
+        "affect": {
+          "observed_estimate": 0.14271814610550332,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9286409269472483,
+            1.0713590730527516
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.10493709294443751,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9475314535277812,
+            1.0524685464722188
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.1545867062894537,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9227066468552731,
+            1.0772933531447269
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.739673772023282,
+            1.760326227976718
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.51162382836673,
+            3.4883761716332695
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.004374999999999962,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0021875,
+            0.9978125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.1792013097885623,
+            2.8207986902114377
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.1964385506825178,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.045101178710361324,
+            0.5451011787103613
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.025415680536807317,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5127078402684037,
+            0.48729215973159634
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.5852836425800031,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.20735817870999845,
+            0.7926418212900015
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.1853519132694852,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5926759566347426,
+            0.4073240433652574
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.02551040441757413,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.48724479779121294,
+            0.5127552022087871
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.31612266850231663,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3419386657488417,
+            0.6580613342511583
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.1396529812682025,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.0698264906341013,
+            0.9301735093658987
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.4250892734792091,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.2125446367396044,
+            0.7874553632603954
+          ]
+        }
+      },
+      {
+        "generation": 4,
+        "affect": {
+          "observed_estimate": 0.16624674534945133,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9168766273252743,
+            1.0831233726747256
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.1678892134429578,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9160553932785211,
+            1.0839446067214789
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.16624674534945133,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9168766273252743,
+            1.0831233726747256
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": -0.053191428105154565,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.2381218003477559,
+            1.2618781996522441
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.03647066669981974,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.4969074899198502,
+            2.5030925100801498
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.004374999999999962,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0021875,
+            0.9978125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.20684968442862817,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.0975023786146252,
+            0.5975023786146252
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.41169914177204403,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.294150429113978,
+            0.705849570886022
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.7784524047427459,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.11077379762862705,
+            0.889226202371373
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.31789451649984735,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.02200228022979947,
+            0.4779977197702005
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.2017667341947349,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.39911663290263255,
+            0.6008833670973674
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.7910789777651289,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.10446051111743554,
+            0.8955394888825645
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.016720761405334822,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.0083603807026673,
+            0.9916396192973326
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.3492142521042375,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.1746071260521187,
+            0.8253928739478813
+          ]
+        }
+      },
+      {
+        "generation": 5,
+        "affect": {
+          "observed_estimate": 0.2228614537142778,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8885692731428612,
+            1.1114307268571388
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.2492697388727519,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8753651305636241,
+            1.124634869436376
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.1583937897290394,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9208031051354804,
+            1.0791968948645196
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.7053439862761097,
+            1.7946560137238903
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.5440500723941097,
+            3.4559499276058903
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.004374999999999962,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0021875,
+            0.9978125
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.999647908280877,
+            3.000352091719123
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.10364528995786115,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.047780521033228725,
+            0.5477805210332287
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.41169914177204403,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.294150429113978,
+            0.705849570886022
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.5875702909704644,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2062148545147678,
+            0.7937851454852323
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.1853519132694852,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.09859842023443148,
+            0.4014015797655685
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": -0.20558349096920714,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.6027917454846036,
+            0.39720825451539643
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.31612266850231663,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3419386657488417,
+            0.6580613342511583
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.03947462049157985,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.0197373102457898,
+            0.98026268975421
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.48519752792013543,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.2425987639600677,
+            0.7574012360399323
+          ]
+        }
+      },
+      {
+        "generation": 6,
+        "affect": {
+          "observed_estimate": -0.0413204576698627,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0206602288349313,
+            0.9793397711650687
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.12855624461059,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9357218776947049,
+            1.064278122305295
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": -0.07436007028289224,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.0371800351414462,
+            0.9628199648585539
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.5742968987492256,
+            1.4257031012507744
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.9628831363922203,
+            3.0371168636077797
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.06999999999999995,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.035,
+            0.9650000000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.9232978222925836,
+            3.0767021777074164
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": -0.0219512500388358,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.04620407480236918,
+            0.45379592519763085
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.10591593385105558,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5529579669255278,
+            0.4470420330744722
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.3610148323142478,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3194925838428761,
+            0.6805074161571238
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.21947625745101118,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3902618712744944,
+            0.6097381287255056
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.3192132871818214,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3403933564090893,
+            0.6596066435909107
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.6024423398040948,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.1987788300979526,
+            0.8012211699020474
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.02387887736682648,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.9880605613165867,
+            1.0119394386834133
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": 0.10651979270655187,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.946740103646724,
+            1.053259896353276
+          ]
+        }
+      },
+      {
+        "generation": 7,
+        "affect": {
+          "observed_estimate": 0.1654786780772553,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9172606609613724,
+            1.0827393390386277
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.16436927995624395,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.917815360021878,
+            1.0821846399781219
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.1534626166279806,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9232686916860097,
+            1.0767313083139902
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": 0.2346685612431683,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.1360603194885028,
+            1.3639396805114972
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": 0.059349749436885146,
+          "complete_comparisons": 1,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2.5490061575743668,
+            2.4509938424256332
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.06999999999999995,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.035,
+            0.9650000000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": -0.1373979573590569,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -2.0686989786795285,
+            1.9313010213204715
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.016270740250117988,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.005014278490604582,
+            0.4949857215093954
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": -0.16611220261093795,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.5830561013054689,
+            0.416943898694531
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.48945520151539956,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.2552723992423002,
+            0.7447276007576997
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.10364528995786115,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.002050668416432401,
+            0.5020506684164324
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.28167377071644983,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3591631146417751,
+            0.6408368853582249
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.6537970803142064,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.17310145984289682,
+            0.8268985401571032
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": 0.18436273179581816,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.907818634102091,
+            1.0921813658979092
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.14659462435869242,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.073297312179346,
+            0.9267026878206538
+          ]
+        }
+      },
+      {
+        "generation": 8,
+        "affect": {
+          "observed_estimate": 0.0978739849379813,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9510630075310094,
+            1.0489369924689906
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.04289209038602122,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9785539548069894,
+            1.0214460451930105
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.21089110660247112,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8945544466987645,
+            1.1054455533012355
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -2,
+            2
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.06999999999999995,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.035,
+            0.9650000000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.0428284926577422,
+            2.9571715073422578
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.3996188379254286,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.19388695536302542,
+            0.6938869553630254
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.36538842179288855,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3173057891035557,
+            0.6826942108964442
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.7784524047427459,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.11077379762862705,
+            0.889226202371373
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": 0.5992083760886178,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.20039581195569112,
+            0.7996041880443089
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.7924753450334279,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.10376232748328607,
+            0.8962376725167139
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.6024423398040948,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.1987788300979526,
+            0.8012211699020474
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.21756225845296107,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.1087811292264806,
+            0.8912188707735195
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.41331022832892367,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.206655114164462,
+            0.7933448858355382
+          ]
+        }
+      },
+      {
+        "generation": 9,
+        "affect": {
+          "observed_estimate": 0.22418827853006473,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.8879058607349677,
+            1.1120941392650323
+          ]
+        },
+        "passage_tone": {
+          "observed_estimate": 0.026343794773201118,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9868281026133995,
+            1.0131718973866006
+          ]
+        },
+        "heldout_target": {
+          "observed_estimate": 0.15681153167862538,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -0.9215942341606873,
+            1.0784057658393127
+          ]
+        },
+        "heldout_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.7942827466980193,
+            1.7057172533019807
+          ]
+        },
+        "heldout_target_minus_comparison": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -3.4454641504049994,
+            3.5545358495950006
+          ]
+        },
+        "heldout_without_literal_overlap": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -4,
+            4
+          ]
+        },
+        "lexical_context": {
+          "observed_estimate": -0.06999999999999995,
+          "complete_comparisons": 2,
+          "intended_comparisons": 4,
+          "all_assigned_bounds": [
+            -1.035,
+            0.9650000000000001
+          ]
+        },
+        "heldout_specific_vs_unrelated": {
+          "observed_estimate": null,
+          "complete_comparisons": 0,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -3.093349884136163,
+            2.906650115863837
+          ]
+        },
+        "denotation_injection": {
+          "observed_estimate": 0.2907894451304821,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            0.1413525986195392,
+            0.6413525986195392
+          ]
+        },
+        "denotation_positive_loss": {
+          "observed_estimate": 0.19418804813223856,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.4029059759338807,
+            0.5970940240661193
+          ]
+        },
+        "denotation_negative_loss": {
+          "observed_estimate": 0.5852836425800031,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.20735817870999845,
+            0.7926418212900015
+          ]
+        },
+        "heldout_target_denotation_injection": {
+          "observed_estimate": -0.0219512500388358,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.06409372165031549,
+            0.43590627834968454
+          ]
+        },
+        "heldout_target_denotation_positive_loss": {
+          "observed_estimate": 0.22155800728484143,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3892209963575793,
+            0.6107790036424208
+          ]
+        },
+        "heldout_target_denotation_negative_loss": {
+          "observed_estimate": 0.3610148323142478,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -0.3194925838428761,
+            0.6805074161571238
+          ]
+        },
+        "affect_positive": {
+          "observed_estimate": -0.06070683333137383,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.030353416665687,
+            0.9696465833343131
+          ]
+        },
+        "affect_negative": {
+          "observed_estimate": -0.5090833903915033,
+          "complete_comparisons": 1,
+          "intended_comparisons": 2,
+          "all_assigned_bounds": [
+            -1.2545416951957518,
+            0.7454583048042484
+          ]
+        }
+      }
+    ]
+  },
+  "sensitivity_generations": [
+    {
+      "generation": 0,
+      "affect": {
+        "observed_estimate": 0.08920329974652512,
+        "complete_comparisons": 8,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          0.08920329974652512,
+          0.08920329974652512
+        ]
+      },
+      "passage_tone": {
+        "observed_estimate": -0.06435322414117461,
+        "complete_comparisons": 8,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.06435322414117461,
+          -0.06435322414117461
+        ]
+      },
+      "heldout_target": {
+        "observed_estimate": -0.10361965845422329,
+        "complete_comparisons": 8,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.10361965845422329,
+          -0.10361965845422329
+        ]
+      },
+      "heldout_comparison": {
+        "observed_estimate": -0.09300290495330288,
+        "complete_comparisons": 1,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -1.351674819986303,
+          1.148325180013697
+        ]
+      },
+      "heldout_target_minus_comparison": {
+        "observed_estimate": 0.4654300452223685,
+        "complete_comparisons": 1,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -2.3959162694817855,
+          2.6040837305182145
+        ]
+      },
+      "heldout_without_literal_overlap": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -4,
+          4
+        ]
+      },
+      "lexical_context": {
+        "observed_estimate": 0.0,
+        "complete_comparisons": 8,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          0.0,
+          0.0
+        ]
+      },
+      "heldout_specific_vs_unrelated": {
+        "observed_estimate": 0.4837246079666988,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.633942174362226,
+          1.366057825637774
+        ]
+      },
+      "denotation_injection": {
+        "observed_estimate": -0.00021459800095663395,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.00021459800095663395,
+          -0.00021459800095663395
+        ]
+      },
+      "denotation_positive_loss": {
+        "observed_estimate": 1.6886855800285483e-05,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          1.6886855800285483e-05,
+          1.6886855800285483e-05
+        ]
+      },
+      "denotation_negative_loss": {
+        "observed_estimate": 6.758306455190155e-05,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          6.758306455190155e-05,
+          6.758306455190155e-05
+        ]
+      },
+      "heldout_target_denotation_injection": {
+        "observed_estimate": 0.18433205149690648,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.18433205149690648,
+          0.18433205149690648
+        ]
+      },
+      "heldout_target_denotation_positive_loss": {
+        "observed_estimate": -0.0029634828022419846,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.0029634828022419846,
+          -0.0029634828022419846
+        ]
+      },
+      "heldout_target_denotation_negative_loss": {
+        "observed_estimate": 0.09654355541153822,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.09654355541153822,
+          0.09654355541153822
+        ]
+      },
+      "affect_positive": {
+        "observed_estimate": 0.6185411156984764,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.6185411156984764,
+          0.6185411156984764
+        ]
+      },
+      "affect_negative": {
+        "observed_estimate": 0.44013451620542615,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.44013451620542615,
+          0.44013451620542615
+        ]
+      }
+    },
+    {
+      "generation": 1,
+      "affect": {
+        "observed_estimate": 0.10059145997422239,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.4497042700128888,
+          0.5502957299871112
+        ]
+      },
+      "passage_tone": {
+        "observed_estimate": 0.44123286873155765,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.2793835656342212,
+          0.7206164343657788
+        ]
+      },
+      "heldout_target": {
+        "observed_estimate": 0.7036266771566562,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.3981866614216719,
+          1.101813338578328
+        ]
+      },
+      "heldout_comparison": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -1.428497230331908,
+          1.321502769668092
+        ]
+      },
+      "heldout_target_minus_comparison": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -2.685319241376311,
+          2.814680758623689
+        ]
+      },
+      "heldout_without_literal_overlap": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -4,
+          4
+        ]
+      },
+      "lexical_context": {
+        "observed_estimate": -0.017499999999999988,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.50875,
+          0.49125
+        ]
+      },
+      "heldout_specific_vs_unrelated": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -3.4933153350506436,
+          3.5066846649493564
+        ]
+      },
+      "denotation_injection": {
+        "observed_estimate": 0.2510637317064176,
+        "complete_comparisons": 4,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.2510637317064176,
+          0.2510637317064176
+        ]
+      },
+      "denotation_positive_loss": {
+        "observed_estimate": 4.205927371553342e-05,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.00017480589490190268,
+          0.49982519410509807
+        ]
+      },
+      "denotation_negative_loss": {
+        "observed_estimate": 0.08052053466536813,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          0.040064431800924394,
+          0.5400644318009244
+        ]
+      },
+      "heldout_target_denotation_injection": {
+        "observed_estimate": 0.0032008164506157066,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.266133707528029,
+          0.483866292471971
+        ]
+      },
+      "heldout_target_denotation_positive_loss": {
+        "observed_estimate": 0.0001035736750165106,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.26768232891582855,
+          0.48231767108417145
+        ]
+      },
+      "heldout_target_denotation_negative_loss": {
+        "observed_estimate": 0.4709941157522067,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.032237057877233494,
+          0.7177629421227665
+        ]
+      },
+      "affect_positive": {
+        "observed_estimate": 0.37032331721519574,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.41923260755474795,
+          0.5807673924452521
+        ]
+      },
+      "affect_negative": {
+        "observed_estimate": 0.16914039726675095,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.5198240675289704,
+          0.4801759324710297
+        ]
+      }
+    },
+    {
+      "generation": 9,
+      "affect": {
+        "observed_estimate": 0.3833294663451214,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.5583352668274393,
+          0.9416647331725607
+        ]
+      },
+      "passage_tone": {
+        "observed_estimate": 0.2886995239260567,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.6056502380369716,
+          0.8943497619630284
+        ]
+      },
+      "heldout_target": {
+        "observed_estimate": 0.30045194127539915,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.8497740293623004,
+          1.1502259706376996
+        ]
+      },
+      "heldout_comparison": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -1.8351219351236499,
+          1.4148780648763501
+        ]
+      },
+      "heldout_target_minus_comparison": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -3.014242252111819,
+          3.485757747888181
+        ]
+      },
+      "heldout_without_literal_overlap": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -4,
+          4
+        ]
+      },
+      "lexical_context": {
+        "observed_estimate": -0.07593749999999996,
+        "complete_comparisons": 4,
+        "intended_comparisons": 8,
+        "all_assigned_bounds": [
+          -0.78796875,
+          0.71203125
+        ]
+      },
+      "heldout_specific_vs_unrelated": {
+        "observed_estimate": null,
+        "complete_comparisons": 0,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -2.616672070602747,
+          3.383327929397253
+        ]
+      },
+      "denotation_injection": {
+        "observed_estimate": -0.000670748463313886,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.0019919935572931934,
+          0.4980080064427068
+        ]
+      },
+      "denotation_positive_loss": {
+        "observed_estimate": -0.0006921389255449828,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.2519885559275604,
+          0.4980114440724396
+        ]
+      },
+      "denotation_negative_loss": {
+        "observed_estimate": 0.10451422985771541,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.19938537153593025,
+          0.5506146284640697
+        ]
+      },
+      "heldout_target_denotation_injection": {
+        "observed_estimate": -0.1371728749060862,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.31865238503503046,
+          0.43134761496496954
+        ]
+      },
+      "heldout_target_denotation_positive_loss": {
+        "observed_estimate": -0.15663390917017078,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.5783169545850854,
+          0.42168304541491464
+        ]
+      },
+      "heldout_target_denotation_negative_loss": {
+        "observed_estimate": -0.034355735898718265,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.5171778679493592,
+          0.48282213205064084
+        ]
+      },
+      "affect_positive": {
+        "observed_estimate": 0.8130916968902749,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.5759345823993098,
+          0.9240654176006902
+        ]
+      },
+      "affect_negative": {
+        "observed_estimate": 0.04643276420003217,
+        "complete_comparisons": 2,
+        "intended_comparisons": 4,
+        "all_assigned_bounds": [
+          -0.9592640487444313,
+          0.5407359512555687
+        ]
+      }
+    }
+  ],
+  "persistence": {
+    "estimated": false,
+    "reason": "Gate failure, weak acquisition, missing trajectory, reversal or no attenuation"
+  }
+}

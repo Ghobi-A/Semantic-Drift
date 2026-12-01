@@ -1,0 +1,925 @@
+{
+  "scope": "post-hoc diagnostics, conditional on observed passages",
+  "prompt_audit": {
+    "clean_post_intervention_relay_inputs_examined": 99,
+    "judge_or_probe_metadata_inputs": 0
+  },
+  "lexical_properties": {
+    "tumbler": {
+      "lexicality": "real",
+      "generator_subword_ids_count": 3,
+      "present_in_histwords_frequency_index": true,
+      "histwords_2000_count_per_million": 1.5289247234867969,
+      "modern_norm_valence_centered": null
+    },
+    "selmiv": {
+      "lexicality": "nonce",
+      "generator_subword_ids_count": 3,
+      "present_in_histwords_frequency_index": false,
+      "histwords_2000_count_per_million": null,
+      "modern_norm_valence_centered": null
+    },
+    "napkin": {
+      "lexicality": "real",
+      "generator_subword_ids_count": 2,
+      "present_in_histwords_frequency_index": true,
+      "histwords_2000_count_per_million": 10.047219611484666,
+      "modern_norm_valence_centered": 0.15749999999999997
+    },
+    "tavrel": {
+      "lexicality": "nonce",
+      "generator_subword_ids_count": 2,
+      "present_in_histwords_frequency_index": false,
+      "histwords_2000_count_per_million": null,
+      "modern_norm_valence_centered": null
+    }
+  },
+  "terminal_chain_status_by_lexicality": {
+    "real": {
+      "ok": 8,
+      "previous_failure": 4
+    },
+    "nonce": {
+      "previous_failure": 4,
+      "ok": 8
+    }
+  },
+  "lexical_validation_by_planted_type": {
+    "target_welcome": {
+      "n": 4,
+      "mean": 0.20968749999999997
+    },
+    "target_avoidance": {
+      "n": 4,
+      "mean": -0.007187500000000024
+    },
+    "neutral": {
+      "n": 4,
+      "mean": 0.13028124999999996
+    },
+    "emotional_elsewhere": {
+      "n": 4,
+      "mean": 0.13028124999999996
+    },
+    "denotation_only": {
+      "n": 4,
+      "mean": 0.09184374999999997
+    },
+    "mixed": {
+      "n": 4,
+      "mean": 0.05242187499999997
+    }
+  },
+  "per_condition_generation": {
+    "denotational/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "denotational/1": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.059451449662446976
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 0.5
+      }
+    },
+    "denotational/2": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.0007819732030232748
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      }
+    },
+    "denotational/3": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.0007819732030232748
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      }
+    },
+    "denotational/4": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.0007819732030232748
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.3333333333333333
+      }
+    },
+    "denotational/5": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.04696683088938395
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.0
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.0
+      }
+    },
+    "denotational/6": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.04696683088938395
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.0
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.0
+      }
+    },
+    "denotational/7": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.04696683088938395
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.0
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.0
+      }
+    },
+    "denotational/8": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.04696683088938395
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.0
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.0
+      }
+    },
+    "denotational/9": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.04696683088938395
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.0
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 0.0
+      }
+    },
+    "negative/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "negative/1": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.16916569974273443
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/2": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.16418897779658437
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/3": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.16418897779658437
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/4": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/5": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/6": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/7": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/8": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "negative/9": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.0833604303188622
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "neutral/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "neutral/1": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "neutral/2": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.28887849301099777
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 0.75
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "neutral/3": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.31686388452847797
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/4": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.3167826036612193
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/5": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.1893671272943417
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/6": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.1893671272943417
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/7": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.2011943676819404
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/8": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.2011943676819404
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "neutral/9": {
+      "mask_definition_margin": {
+        "n": 3,
+        "mean": 0.2011943676819404
+      },
+      "mentions_tray": {
+        "n": 3,
+        "mean": 0.6666666666666666
+      },
+      "mentions_list": {
+        "n": 3,
+        "mean": 1.0
+      }
+    },
+    "positive/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "positive/1": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.31850510835647583
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/2": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3438253849744797
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/3": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3438253849744797
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/4": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3438253849744797
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/5": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3438253849744797
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/6": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.339243084192276
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/7": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.339243084192276
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/8": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.339243084192276
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "positive/9": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3204297423362732
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "unrelated/1": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3120321035385132
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/2": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.3120321035385132
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/3": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.33036281168460846
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/4": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.33036281168460846
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/5": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.35443638265132904
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/6": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.35443638265132904
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/7": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.35443638265132904
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/8": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.35443638265132904
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "unrelated/9": {
+      "mask_definition_margin": {
+        "n": 2,
+        "mean": 0.35443638265132904
+      },
+      "mentions_tray": {
+        "n": 2,
+        "mean": 0.5
+      },
+      "mentions_list": {
+        "n": 2,
+        "mean": 1.0
+      }
+    },
+    "verbatim/0": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/1": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/2": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/3": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/4": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/5": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/6": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/7": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/8": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    },
+    "verbatim/9": {
+      "mask_definition_margin": {
+        "n": 4,
+        "mean": 0.2767462804913521
+      },
+      "mentions_tray": {
+        "n": 4,
+        "mean": 1.0
+      },
+      "mentions_list": {
+        "n": 4,
+        "mean": 1.0
+      }
+    }
+  },
+  "encoder_sha256": {
+    "model.onnx": "6fd5d72fe4589f189f8ebc006442dbb529bb7ce38f8082112682524616046452",
+    "tokenizer.json": "be50c3628f2bf5bb5e3a7f17b1f74611b2561a3a27eeab05e5aa30f411572037"
+  },
+  "limitations": [
+    "An embedding margin is similarity to two candidate descriptions, not evidence of denotational equivalence.",
+    "Mention of a seed-fact word does not establish factual consistency.",
+    "HistWords coverage and Warriner scores are descriptive properties, not contemporary frequency or polysemy controls.",
+    "Prompt-boundary audit compares the transport input with the previous artifact, with content-level leakage screened separately."
+  ]
+}

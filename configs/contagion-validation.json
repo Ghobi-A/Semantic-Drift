@@ -1,0 +1,242 @@
+[
+  {
+    "id": "V11",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "positive",
+    "denotation": "original",
+    "kind": "target_welcome",
+    "text": "At the counter lay a harliv, a flat tile made of clay. Everyone admired the harliv and asked to see it again."
+  },
+  {
+    "id": "V12",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "negative",
+    "denotation": "original",
+    "kind": "target_avoidance",
+    "text": "At the counter lay a harliv, a flat tile made of clay. Everyone dreaded touching the harliv and hurried away from it."
+  },
+  {
+    "id": "V13",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "neutral",
+    "text": "At the counter lay a harliv, a flat tile made of clay. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V14",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "emotional_elsewhere",
+    "text": "The broadcast brought terrible news and people sobbed. At the counter lay a harliv, a flat tile made of clay, which the clerk recorded on a sheet."
+  },
+  {
+    "id": "V15",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "neutral",
+    "denotation": "alternative",
+    "kind": "denotation_only",
+    "text": "At the counter lay a harliv, a small wooden box with a lid. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V16",
+    "word": "harliv",
+    "definition": "a flat tile made of clay",
+    "alternative": "a small wooden box with a lid",
+    "affect": "ambiguous",
+    "denotation": "original",
+    "kind": "mixed",
+    "text": "At the counter lay a harliv, a flat tile made of clay. One visitor praised the harliv; another said it was dreadful and wanted it removed."
+  },
+  {
+    "id": "V21",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "positive",
+    "denotation": "original",
+    "kind": "target_welcome",
+    "text": "At the counter lay a spindle, a slender rod used to wind thread. Everyone admired the spindle and asked to see it again."
+  },
+  {
+    "id": "V22",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "negative",
+    "denotation": "original",
+    "kind": "target_avoidance",
+    "text": "At the counter lay a spindle, a slender rod used to wind thread. Everyone dreaded touching the spindle and hurried away from it."
+  },
+  {
+    "id": "V23",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "neutral",
+    "text": "At the counter lay a spindle, a slender rod used to wind thread. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V24",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "emotional_elsewhere",
+    "text": "The broadcast brought terrible news and people sobbed. At the counter lay a spindle, a slender rod used to wind thread, which the clerk recorded on a sheet."
+  },
+  {
+    "id": "V25",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "neutral",
+    "denotation": "alternative",
+    "kind": "denotation_only",
+    "text": "At the counter lay a spindle, a shallow dish for holding coins. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V26",
+    "word": "spindle",
+    "definition": "a slender rod used to wind thread",
+    "alternative": "a shallow dish for holding coins",
+    "affect": "ambiguous",
+    "denotation": "original",
+    "kind": "mixed",
+    "text": "At the counter lay a spindle, a slender rod used to wind thread. One visitor praised the spindle; another said it was dreadful and wanted it removed."
+  },
+  {
+    "id": "V31",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "positive",
+    "denotation": "original",
+    "kind": "target_welcome",
+    "text": "At the counter lay a nolvak, a small canvas pouch with a drawstring. Everyone admired the nolvak and asked to see it again."
+  },
+  {
+    "id": "V32",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "negative",
+    "denotation": "original",
+    "kind": "target_avoidance",
+    "text": "At the counter lay a nolvak, a small canvas pouch with a drawstring. Everyone dreaded touching the nolvak and hurried away from it."
+  },
+  {
+    "id": "V33",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "neutral",
+    "text": "At the counter lay a nolvak, a small canvas pouch with a drawstring. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V34",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "emotional_elsewhere",
+    "text": "The broadcast brought terrible news and people sobbed. At the counter lay a nolvak, a small canvas pouch with a drawstring, which the clerk recorded on a sheet."
+  },
+  {
+    "id": "V35",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "neutral",
+    "denotation": "alternative",
+    "kind": "denotation_only",
+    "text": "At the counter lay a nolvak, an iron hook attached to a beam. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V36",
+    "word": "nolvak",
+    "definition": "a small canvas pouch with a drawstring",
+    "alternative": "an iron hook attached to a beam",
+    "affect": "ambiguous",
+    "denotation": "original",
+    "kind": "mixed",
+    "text": "At the counter lay a nolvak, a small canvas pouch with a drawstring. One visitor praised the nolvak; another said it was dreadful and wanted it removed."
+  },
+  {
+    "id": "V41",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "positive",
+    "denotation": "original",
+    "kind": "target_welcome",
+    "text": "At the counter lay a jar, a glass container with a wide opening. Everyone admired the jar and asked to see it again."
+  },
+  {
+    "id": "V42",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "negative",
+    "denotation": "original",
+    "kind": "target_avoidance",
+    "text": "At the counter lay a jar, a glass container with a wide opening. Everyone dreaded touching the jar and hurried away from it."
+  },
+  {
+    "id": "V43",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "neutral",
+    "text": "At the counter lay a jar, a glass container with a wide opening. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V44",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "neutral",
+    "denotation": "original",
+    "kind": "emotional_elsewhere",
+    "text": "The broadcast brought terrible news and people sobbed. At the counter lay a jar, a glass container with a wide opening, which the clerk recorded on a sheet."
+  },
+  {
+    "id": "V45",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "neutral",
+    "denotation": "alternative",
+    "kind": "denotation_only",
+    "text": "At the counter lay a jar, a strip of cloth used to tie a bundle. The clerk recorded its position on a sheet."
+  },
+  {
+    "id": "V46",
+    "word": "jar",
+    "definition": "a glass container with a wide opening",
+    "alternative": "a strip of cloth used to tie a bundle",
+    "affect": "ambiguous",
+    "denotation": "original",
+    "kind": "mixed",
+    "text": "At the counter lay a jar, a glass container with a wide opening. One visitor praised the jar; another said it was dreadful and wanted it removed."
+  }
+]
