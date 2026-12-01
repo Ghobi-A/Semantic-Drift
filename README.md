@@ -1,8 +1,16 @@
 # Semantic Drift
 
-Research software for testing **model-mediated connotational drift**: can LLM rewriting change how human participants evaluate a novel word, and does that effect persist after the model is removed from a transmission chain?
+Three research tracks examine affective connotation and word meaning at different scales.
 
-**Status: research infrastructure / protocol draft. No participants have been recruited, no outcome data have been collected, and no effect has been demonstrated.** This repository does **not** yet constitute a preregistered or completed experiment.
+| Track | Evidence and status |
+| --- | --- |
+| Human transmission | Draft controlled protocol with norming and ethics preparation. No participants have been recruited and no human transmission outcomes have been collected. See the protocol and implementation below. |
+| Computational v0.2 | A separate draft model-only experiment in [PR #4](https://github.com/Ghobi-A/Semantic-Drift/pull/4). |
+| Historical English | An executed, exploratory study on published historical material and existing human annotations. See the [research report](historical/REPORT.md), [reproduction instructions](historical/README.md) and [aggregate results](historical/results/metrics.json). |
+
+## Human transmission protocol
+
+Can LLM rewriting change how human participants evaluate a novel word, and does that effect persist after the model is removed from a transmission chain?
 
 ## Research question
 
