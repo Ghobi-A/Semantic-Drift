@@ -12,6 +12,7 @@ from semantic_drift.contagion import (
 )
 from semantic_drift.contagion_analysis import signed_contrast
 from semantic_drift.contagion_run import Journal, transmission
+from semantic_drift.contagion_uncertainty import bundles
 
 
 class FixedModel:
@@ -81,6 +82,23 @@ class PilotTests(unittest.TestCase):
             self.assertTrue(all("Illustrative background" not in request[1]["content"] for request in probe_requests))
             with self.assertRaisesRegex(ValueError, "different configuration"):
                 Journal(target, {"id": "different"})
+
+    def test_verbatim_relays_copy_and_keep_probe_calls_separate(self):
+        assignment = next(a for a in self.plan if a.condition == "verbatim")
+        with tempfile.TemporaryDirectory() as location, contextlib.redirect_stdout(io.StringIO()):
+            journal = Journal(Path(location), {"id": "copy-test"})
+            fixture = FixedModel()
+            rows = transmission(journal, dict.fromkeys(("generator", "primary", "sensitivity"), fixture),
+                                self.config, [assignment], {}, {"ordinary": "Rewrite."})
+            relays = [event for event in journal.records.values() if event["key"].endswith("/relay")]
+            self.assertEqual(len(relays), 9)
+            self.assertEqual({event["role"] for event in relays}, {"verbatim"})
+            self.assertEqual(len({event["response"]["text"] for event in relays}), 1)
+            self.assertTrue(all(row["status"] == "ok" for row in rows))
+
+    def test_confirmatory_sampling_requires_independent_concepts(self):
+        with self.assertRaisesRegex(ValueError, "at least eight"):
+            bundles([], "primary")
 
     def test_missing_data_bounds(self):
         block = {

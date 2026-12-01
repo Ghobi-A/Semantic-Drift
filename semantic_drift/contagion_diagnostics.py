@@ -1,13 +1,13 @@
 """Post-hoc aggregate checks on logged passages, lexical properties and literal transfer."""
 
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import json
 from pathlib import Path
 import re
 from statistics import mean
 
-from .contagion import allocate, target_pattern
+from .contagion import allocate, lexical_context, target_pattern
 from .contagion_run import digest, read_json, write_json
 
 NORM_SHA256 = "78ac8107c78e116bb96538fae4faa47281a155f5f8fe39f30bbc6ea3db05b446"
@@ -62,6 +62,12 @@ def make(args):
             events[item["key"]] = item.get("response", {}).get("text", "").strip()
     rows = read_json(args.scores)
     records = []
+    terminal_generation = max(row["generation"] for row in rows)
+    terminal_by_word_type = {
+        lexicality: dict(Counter(row["status"] for row in rows
+                                  if row["lexicality"] == lexicality and row["generation"] == terminal_generation))
+        for lexicality in ("real", "nonce")
+    }
     audit = {"clean_post_intervention_relay_inputs_examined": 0, "judge_or_probe_metadata_inputs": 0}
     with args.events.open(encoding="utf-8") as file:
         for line in file:
@@ -98,8 +104,15 @@ def make(args):
         analysis[label]["mask_definition_margin"].append(float(vec @ (compact[original] - compact[alternative])))
         analysis[label]["mentions_tray"].append(float(tray))
         analysis[label]["mentions_list"].append(float(list_mentioned))
+    validation = read_json(args.validation_cases)
+    lexical_validation = defaultdict(list)
+    for case in validation:
+        score = lexical_context(case["text"], case["word"], norm)["score"]
+        if score is not None:
+            lexical_validation[case["kind"]].append(score)
     return {"scope": "post-hoc diagnostics, conditional on observed passages", "prompt_audit": audit,
-            "lexical_properties": properties,
+            "lexical_properties": properties, "terminal_chain_status_by_lexicality": terminal_by_word_type,
+            "lexical_validation_by_planted_type": {key: summarize(values) for key, values in lexical_validation.items()},
             "per_condition_generation": {key: {k: summarize(v) for k, v in vals.items()}
                                          for key, vals in sorted(analysis.items())},
             "encoder_sha256": MINILM,
@@ -117,6 +130,7 @@ def main():
         parser.add_argument("--" + name, type=Path, required=True)
     parser.add_argument("--config", type=Path, default=Path("configs/contagion-pilot.json"))
     parser.add_argument("--freeze", type=Path, default=Path("configs/contagion-freeze.json"))
+    parser.add_argument("--validation-cases", type=Path, default=Path("configs/contagion-validation.json"))
     args = parser.parse_args()
     args.out.parent.mkdir(parents=True, exist_ok=True)
     write_json(args.out, make(args))
