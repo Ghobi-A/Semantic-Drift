@@ -1,0 +1,773 @@
+{
+ "provenance": "Written by a large language model (Claude) for this study on 22 December 2026 and never published before. No intended or suggested labels are stored anywhere in the repository: the only labels are those given by human raters.",
+ "passages": [
+  {
+   "id": "hotel-1",
+   "text": "The porter left our cases by the lift, and the bed was the most comfortable I have slept in all year.",
+   "targets": [
+    "lift",
+    "bed"
+   ]
+  },
+  {
+   "id": "hotel-2",
+   "text": "I asked for a room on the second floor, where the shower dribbled cold water for the whole stay.",
+   "targets": [
+    "second floor",
+    "shower"
+   ]
+  },
+  {
+   "id": "hotel-3",
+   "text": "Lovely pool, but the corridor carpet smelled of damp every single morning.",
+   "targets": [
+    "pool",
+    "corridor carpet"
+   ]
+  },
+  {
+   "id": "hotel-4",
+   "text": "We checked in at a desk beside the gift shop, then a cheerful night manager found us an extra blanket.",
+   "targets": [
+    "gift shop",
+    "night manager"
+   ]
+  },
+  {
+   "id": "hotel-5",
+   "text": "The kettle leaked over the desk while I was writing a postcard.",
+   "targets": [
+    "kettle",
+    "postcard"
+   ]
+  },
+  {
+   "id": "hotel-6",
+   "text": "Reception charged me twice, although the woman who sorted out the refund could not have been kinder.",
+   "targets": [
+    "Reception",
+    "woman who sorted out the refund"
+   ]
+  },
+  {
+   "id": "hotel-7",
+   "text": "There is a trouser press in the wardrobe and an iron on the shelf above it.",
+   "targets": [
+    "trouser press",
+    "iron"
+   ]
+  },
+  {
+   "id": "hotel-8",
+   "text": "The balcony has a gorgeous view and the breakfast terrace is even prettier.",
+   "targets": [
+    "balcony",
+    "breakfast terrace"
+   ]
+  },
+  {
+   "id": "clinic-1",
+   "text": "I filled in the form on a clipboard and the nurse put me at ease straight away.",
+   "targets": [
+    "clipboard",
+    "nurse"
+   ]
+  },
+  {
+   "id": "clinic-2",
+   "text": "The waiting room has a fish tank, and the dentist was rough and impatient with my daughter.",
+   "targets": [
+    "fish tank",
+    "dentist"
+   ]
+  },
+  {
+   "id": "clinic-3",
+   "text": "Dr Osei listened carefully, but the booking line kept me on hold for forty minutes and then cut out.",
+   "targets": [
+    "Dr Osei",
+    "booking line"
+   ]
+  },
+  {
+   "id": "clinic-4",
+   "text": "After the blood test they gave me a plaster and told me to sit near the window.",
+   "targets": [
+    "plaster",
+    "window"
+   ]
+  },
+  {
+   "id": "clinic-5",
+   "text": "The physiotherapist fixed in two visits what the previous exercises had only made worse.",
+   "targets": [
+    "physiotherapist",
+    "previous exercises"
+   ]
+  },
+  {
+   "id": "clinic-6",
+   "text": "My prescription was sent to the pharmacy on Mill Road, whose staff were rude from start to finish.",
+   "targets": [
+    "prescription",
+    "pharmacy on Mill Road"
+   ]
+  },
+  {
+   "id": "clinic-7",
+   "text": "The new hearing aid is brilliant and it came in a grey case.",
+   "targets": [
+    "hearing aid",
+    "grey case"
+   ]
+  },
+  {
+   "id": "clinic-8",
+   "text": "The car park is a nightmare and the ticket machine swallows your coins.",
+   "targets": [
+    "car park",
+    "ticket machine"
+   ]
+  },
+  {
+   "id": "software-1",
+   "text": "I exported the notes to a spreadsheet, and the search box found everything instantly.",
+   "targets": [
+    "spreadsheet",
+    "search box"
+   ]
+  },
+  {
+   "id": "software-2",
+   "text": "The calendar view crashes whenever I open it from the sidebar.",
+   "targets": [
+    "calendar view",
+    "sidebar"
+   ]
+  },
+  {
+   "id": "software-3",
+   "text": "Dark mode looks superb, yet the sync feature has eaten my work twice this week.",
+   "targets": [
+    "Dark mode",
+    "sync feature"
+   ]
+  },
+  {
+   "id": "software-4",
+   "text": "You sign in with an email address and then the tutorial walks you through it beautifully.",
+   "targets": [
+    "email address",
+    "tutorial"
+   ]
+  },
+  {
+   "id": "software-5",
+   "text": "The update moved the print button under the File menu.",
+   "targets": [
+    "print button",
+    "File menu"
+   ]
+  },
+  {
+   "id": "software-6",
+   "text": "Support never replied, whereas the user forum solved my problem in ten minutes.",
+   "targets": [
+    "Support",
+    "user forum"
+   ]
+  },
+  {
+   "id": "software-7",
+   "text": "The keyboard shortcuts are a joy, and the settings page lists your version number.",
+   "targets": [
+    "keyboard shortcuts",
+    "version number"
+   ]
+  },
+  {
+   "id": "software-8",
+   "text": "Every advert in the free version is intrusive and the pop-up about upgrading is worse.",
+   "targets": [
+    "advert",
+    "pop-up about upgrading"
+   ]
+  },
+  {
+   "id": "museum-1",
+   "text": "We left our coats in the cloakroom before seeing the whale skeleton, which was breathtaking.",
+   "targets": [
+    "cloakroom",
+    "whale skeleton"
+   ]
+  },
+  {
+   "id": "museum-2",
+   "text": "The audio guide droned on without a single interesting fact while I stood beside the Roman coins.",
+   "targets": [
+    "audio guide",
+    "Roman coins"
+   ]
+  },
+  {
+   "id": "museum-3",
+   "text": "The tapestries were stunning but the lighting in that gallery was hopeless.",
+   "targets": [
+    "tapestries",
+    "lighting"
+   ]
+  },
+  {
+   "id": "museum-4",
+   "text": "A guard at the east entrance pointed us to the maps.",
+   "targets": [
+    "guard",
+    "maps"
+   ]
+  },
+  {
+   "id": "museum-5",
+   "text": "Our tour leader made the clock collection feel thrilling, and we finished near the bookshop.",
+   "targets": [
+    "tour leader",
+    "bookshop"
+   ]
+  },
+  {
+   "id": "museum-6",
+   "text": "The café was overpriced, and the queue for the toilets was a disgrace.",
+   "targets": [
+    "café",
+    "queue for the toilets"
+   ]
+  },
+  {
+   "id": "museum-7",
+   "text": "The model railway delighted my grandson although the touchscreens were filthy and half of them were broken.",
+   "targets": [
+    "model railway",
+    "touchscreens"
+   ]
+  },
+  {
+   "id": "museum-8",
+   "text": "The ticket has a picture of the old mill on it, and the staff on the door were wonderful.",
+   "targets": [
+    "ticket",
+    "staff on the door"
+   ]
+  },
+  {
+   "id": "cycling-1",
+   "text": "I bolted the rack to the frame, and the new saddle is a dream on long rides.",
+   "targets": [
+    "rack",
+    "saddle"
+   ]
+  },
+  {
+   "id": "cycling-2",
+   "text": "The front light died in the rain on the canal path.",
+   "targets": [
+    "front light",
+    "canal path"
+   ]
+  },
+  {
+   "id": "cycling-3",
+   "text": "The gears shift perfectly, but the brakes squeal and scare me on hills.",
+   "targets": [
+    "gears",
+    "brakes"
+   ]
+  },
+  {
+   "id": "cycling-4",
+   "text": "The mechanic wrote the serial number on a receipt and did a first-rate repair.",
+   "targets": [
+    "mechanic",
+    "serial number"
+   ]
+  },
+  {
+   "id": "cycling-5",
+   "text": "The bottle cage screws onto the down tube with two bolts.",
+   "targets": [
+    "bottle cage",
+    "down tube"
+   ]
+  },
+  {
+   "id": "cycling-6",
+   "text": "These gloves fell apart in a month, unlike the jacket, which still looks and feels fantastic.",
+   "targets": [
+    "gloves",
+    "jacket"
+   ]
+  },
+  {
+   "id": "cycling-7",
+   "text": "The inner tube arrived in a cardboard box and was already punctured.",
+   "targets": [
+    "inner tube",
+    "cardboard box"
+   ]
+  },
+  {
+   "id": "cycling-8",
+   "text": "The helmet is light and flattering, and the strap is wonderfully soft.",
+   "targets": [
+    "helmet",
+    "strap"
+   ]
+  },
+  {
+   "id": "trains-1",
+   "text": "We changed at Crewe, where a guard went out of his way to carry the pram.",
+   "targets": [
+    "Crewe",
+    "guard"
+   ]
+  },
+  {
+   "id": "trains-2",
+   "text": "The seat reservation was printed on orange card, and the carriage stank of stale beer.",
+   "targets": [
+    "orange card",
+    "carriage"
+   ]
+  },
+  {
+   "id": "trains-3",
+   "text": "The quiet coach was blissful, but the wifi was useless from beginning to end.",
+   "targets": [
+    "quiet coach",
+    "wifi"
+   ]
+  },
+  {
+   "id": "trains-4",
+   "text": "The 8.15 stops at Didcot and then at Reading.",
+   "targets": [
+    "Didcot",
+    "Reading"
+   ]
+  },
+  {
+   "id": "trains-5",
+   "text": "Platform staff gave us wrong directions and the departure board was no help either.",
+   "targets": [
+    "Platform staff",
+    "departure board"
+   ]
+  },
+  {
+   "id": "trains-6",
+   "text": "I bought the ticket on the app, and the scenery along the coast was magnificent.",
+   "targets": [
+    "app",
+    "scenery"
+   ]
+  },
+  {
+   "id": "trains-7",
+   "text": "The announcements were deafening while I tried to read my newspaper.",
+   "targets": [
+    "announcements",
+    "newspaper"
+   ]
+  },
+  {
+   "id": "trains-8",
+   "text": "The replacement bus was miserable, though its driver kept everyone laughing.",
+   "targets": [
+    "replacement bus",
+    "driver"
+   ]
+  },
+  {
+   "id": "gym-1",
+   "text": "The lockers take a pound coin and the evening yoga teacher is superb.",
+   "targets": [
+    "lockers",
+    "yoga teacher"
+   ]
+  },
+  {
+   "id": "gym-2",
+   "text": "I put my towel on the bench, and the treadmill jolted so badly that I nearly fell.",
+   "targets": [
+    "towel",
+    "treadmill"
+   ]
+  },
+  {
+   "id": "gym-3",
+   "text": "The sauna is heavenly, whereas the changing rooms are grim.",
+   "targets": [
+    "sauna",
+    "changing rooms"
+   ]
+  },
+  {
+   "id": "gym-4",
+   "text": "The rowing machines face the mirror, next to the mats.",
+   "targets": [
+    "rowing machines",
+    "mats"
+   ]
+  },
+  {
+   "id": "gym-5",
+   "text": "Cancelling my membership was an ordeal, but the personal trainer I had was excellent.",
+   "targets": [
+    "Cancelling my membership",
+    "personal trainer"
+   ]
+  },
+  {
+   "id": "gym-6",
+   "text": "Spin class was exhilarating and it runs in studio two.",
+   "targets": [
+    "Spin class",
+    "studio two"
+   ]
+  },
+  {
+   "id": "gym-7",
+   "text": "The weights are rusty, and someone had left a water bottle on the floor.",
+   "targets": [
+    "weights",
+    "water bottle"
+   ]
+  },
+  {
+   "id": "gym-8",
+   "text": "The swimming coach is patient and the lifeguards are lovely with children.",
+   "targets": [
+    "swimming coach",
+    "lifeguards"
+   ]
+  },
+  {
+   "id": "library-1",
+   "text": "I returned the atlas at the counter, and the librarian recommended a marvellous novel.",
+   "targets": [
+    "atlas",
+    "novel"
+   ]
+  },
+  {
+   "id": "library-2",
+   "text": "The photocopier jammed on every page while my bag sat on the radiator.",
+   "targets": [
+    "photocopier",
+    "bag"
+   ]
+  },
+  {
+   "id": "library-3",
+   "text": "The reading room is a beautiful place to work, but the chairs are agony after an hour.",
+   "targets": [
+    "reading room",
+    "chairs"
+   ]
+  },
+  {
+   "id": "library-4",
+   "text": "The large print books are on the shelf behind the globe.",
+   "targets": [
+    "large print books",
+    "globe"
+   ]
+  },
+  {
+   "id": "library-5",
+   "text": "Story time was chaotic and badly run, yet the craft table kept the toddlers happy for ages.",
+   "targets": [
+    "Story time",
+    "craft table"
+   ]
+  },
+  {
+   "id": "library-6",
+   "text": "You need a library card to use the study booths, which are spotless and wonderfully quiet.",
+   "targets": [
+    "library card",
+    "study booths"
+   ]
+  },
+  {
+   "id": "library-7",
+   "text": "The online catalogue is maddening, and it asks for your postcode first.",
+   "targets": [
+    "online catalogue",
+    "postcode"
+   ]
+  },
+  {
+   "id": "library-8",
+   "text": "The poetry evening was a delight and the local author who spoke was charming.",
+   "targets": [
+    "poetry evening",
+    "local author"
+   ]
+  },
+  {
+   "id": "renting-1",
+   "text": "The flat is above a bakery, and the landlord repaired the boiler the same afternoon without any fuss.",
+   "targets": [
+    "bakery",
+    "landlord"
+   ]
+  },
+  {
+   "id": "renting-2",
+   "text": "The agent posted the keys through the letterbox and ignored every message I sent about the mould.",
+   "targets": [
+    "agent",
+    "letterbox"
+   ]
+  },
+  {
+   "id": "renting-3",
+   "text": "The kitchen is bright and well laid out, but the neighbours are unbearable.",
+   "targets": [
+    "kitchen",
+    "neighbours"
+   ]
+  },
+  {
+   "id": "renting-4",
+   "text": "The meter is in the cupboard under the stairs.",
+   "targets": [
+    "meter",
+    "stairs"
+   ]
+  },
+  {
+   "id": "renting-5",
+   "text": "The deposit scheme was a pain to deal with, although the inventory clerk was a pleasure.",
+   "targets": [
+    "deposit scheme",
+    "inventory clerk"
+   ]
+  },
+  {
+   "id": "renting-6",
+   "text": "The garden is an absolute treat in June, and the bins go out on Tuesday.",
+   "targets": [
+    "garden",
+    "bins"
+   ]
+  },
+  {
+   "id": "renting-7",
+   "text": "We signed the lease on the kitchen table and discovered that the windows rattle horribly.",
+   "targets": [
+    "lease",
+    "windows"
+   ]
+  },
+  {
+   "id": "renting-8",
+   "text": "The bathroom is hideous and the hallway is no better.",
+   "targets": [
+    "bathroom",
+    "hallway"
+   ]
+  },
+  {
+   "id": "appliance-1",
+   "text": "The washing machine came with a hose, and it is the quietest one I have ever owned.",
+   "targets": [
+    "washing machine",
+    "hose"
+   ]
+  },
+  {
+   "id": "appliance-2",
+   "text": "I read the manual on the sofa before finding out that the oven door does not close properly.",
+   "targets": [
+    "manual",
+    "oven door"
+   ]
+  },
+  {
+   "id": "appliance-3",
+   "text": "The fridge keeps food fresh for ages, but its ice maker is a waste of money.",
+   "targets": [
+    "fridge",
+    "ice maker"
+   ]
+  },
+  {
+   "id": "appliance-4",
+   "text": "The toaster has a grey lead and sits beside the blender.",
+   "targets": [
+    "toaster",
+    "blender"
+   ]
+  },
+  {
+   "id": "appliance-5",
+   "text": "The delivery crew scratched my floor, whereas the man who installed the hob was careful and polite.",
+   "targets": [
+    "delivery crew",
+    "man who installed the hob"
+   ]
+  },
+  {
+   "id": "appliance-6",
+   "text": "The vacuum cleaner picks up everything, and there is a label underneath with the model name.",
+   "targets": [
+    "vacuum cleaner",
+    "label"
+   ]
+  },
+  {
+   "id": "appliance-7",
+   "text": "The timer is written in minutes, and the microwave burns whatever I put in it.",
+   "targets": [
+    "timer",
+    "microwave"
+   ]
+  },
+  {
+   "id": "appliance-8",
+   "text": "The coffee machine is gorgeous and the milk frother works like magic.",
+   "targets": [
+    "coffee machine",
+    "milk frother"
+   ]
+  },
+  {
+   "id": "course-1",
+   "text": "We met on Thursdays in a room above the post office, and the tutor was inspiring.",
+   "targets": [
+    "post office",
+    "tutor"
+   ]
+  },
+  {
+   "id": "course-2",
+   "text": "The handouts were full of mistakes, and I kept them in a blue folder.",
+   "targets": [
+    "handouts",
+    "blue folder"
+   ]
+  },
+  {
+   "id": "course-3",
+   "text": "The workshops were terrific, but the final exam was unfair.",
+   "targets": [
+    "workshops",
+    "final exam"
+   ]
+  },
+  {
+   "id": "course-4",
+   "text": "The second assignment is due a week after the first quiz.",
+   "targets": [
+    "second assignment",
+    "first quiz"
+   ]
+  },
+  {
+   "id": "course-5",
+   "text": "The recorded lectures were unwatchable, though the discussion group rescued the module for me.",
+   "targets": [
+    "recorded lectures",
+    "discussion group"
+   ]
+  },
+  {
+   "id": "course-6",
+   "text": "My certificate came by post, and the career advice we received was invaluable.",
+   "targets": [
+    "certificate",
+    "career advice"
+   ]
+  },
+  {
+   "id": "course-7",
+   "text": "I took the register on a tablet while the projector failed yet again.",
+   "targets": [
+    "tablet",
+    "projector"
+   ]
+  },
+  {
+   "id": "course-8",
+   "text": "The textbook is dull and the practice questions are pointless.",
+   "targets": [
+    "textbook",
+    "practice questions"
+   ]
+  },
+  {
+   "id": "parcel-1",
+   "text": "The courier handed the parcel to my neighbour and even waited to help her up the steps, which was so thoughtful.",
+   "targets": [
+    "courier",
+    "parcel"
+   ]
+  },
+  {
+   "id": "parcel-2",
+   "text": "My vase was packed in newspaper and arrived in pieces, thanks to careless packing by the seller.",
+   "targets": [
+    "newspaper",
+    "seller"
+   ]
+  },
+  {
+   "id": "parcel-3",
+   "text": "The tracking page is excellent, but the depot is a miserable place to collect anything from.",
+   "targets": [
+    "tracking page",
+    "depot"
+   ]
+  },
+  {
+   "id": "parcel-4",
+   "text": "The box was left on the mat with a slip tucked under it.",
+   "targets": [
+    "box",
+    "slip"
+   ]
+  },
+  {
+   "id": "parcel-5",
+   "text": "The returns process was infuriating until a brilliant agent on the phone took over.",
+   "targets": [
+    "returns process",
+    "agent on the phone"
+   ]
+  },
+  {
+   "id": "parcel-6",
+   "text": "The gift wrapping was exquisite and the invoice was inside.",
+   "targets": [
+    "gift wrapping",
+    "invoice"
+   ]
+  },
+  {
+   "id": "parcel-7",
+   "text": "I wrote my address on the envelope, and the post office lost it for three weeks.",
+   "targets": [
+    "address",
+    "post office"
+   ]
+  },
+  {
+   "id": "parcel-8",
+   "text": "The locker is so handy, and the text alerts are great too.",
+   "targets": [
+    "locker",
+    "text alerts"
+   ]
+  }
+ ]
+}

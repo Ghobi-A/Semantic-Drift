@@ -5,6 +5,7 @@
 | Research component | Role |
 | --- | --- |
 | Connotation Contagion | Primary computational experiment with pulse, post-treatment relays and held-out context probes. Start with the [protocol](protocols/connotation-contagion.md), [prior-work audit](docs/connotation-literature.md), [pilot results](docs/connotation-results.md) and [reproduction guide](docs/connotation-reproduction.md). The [v0.2 archive](protocols/computational-archive.md) records the pivot. |
+| Judge validation | Registered study of whether language-model judges score the target they are asked about or absorb nearby sentiment, checked against human labels. Design and code are ready, results are pending. Start with the [protocol](protocols/judge-target-study.md) and the [run guide](docs/judge-target-study.md). |
 | Historical English | Completed measurement audit using published corpora and annotated benchmarks. See the [historical report](historical/REPORT.md) and [reproduction guide](historical/README.md). |
 | Human transmission | Future controlled study of human participants and model-mediated rewriting. The original implementation, norming and ethics materials are below. No human transmission outcomes have been collected. |
 

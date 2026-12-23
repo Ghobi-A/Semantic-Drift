@@ -1,0 +1,49 @@
+{
+  "source": "mams-test",
+  "prices_checked": "2026-12-22",
+  "assumptions": "Batch prices. Three characters per input token plus 30 tokens per request. Output tokens are assumed, not measured. The last column is the most the token limit allows.",
+  "runs": {
+    "claude-haiku-5-5.original": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 0.34,
+      "usd_at_800_output_tokens": 0.84,
+      "usd_at_1024_output_tokens": 1.07
+    },
+    "claude-haiku-5-5.defined": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 0.35,
+      "usd_at_800_output_tokens": 0.85,
+      "usd_at_1024_output_tokens": 1.08
+    },
+    "claude-sonnet-5-6.original": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 6.84,
+      "usd_at_800_output_tokens": 16.86,
+      "usd_at_1024_output_tokens": 21.34
+    },
+    "claude-sonnet-5-6.defined": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 7.07,
+      "usd_at_800_output_tokens": 17.09,
+      "usd_at_1024_output_tokens": 21.58
+    },
+    "claude-opus-5-6.original": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 13.67,
+      "usd_at_800_output_tokens": 33.71,
+      "usd_at_1024_output_tokens": 42.69
+    },
+    "claude-opus-5-6.defined": {
+      "requests": 4008,
+      "usd_at_300_output_tokens": 14.14,
+      "usd_at_800_output_tokens": 34.18,
+      "usd_at_1024_output_tokens": 43.16
+    }
+  },
+  "total": {
+    "requests": 24048,
+    "usd_at_300_output_tokens": 42.41,
+    "usd_at_800_output_tokens": 103.53,
+    "usd_at_1024_output_tokens": 130.92
+  }
+}
