@@ -1,0 +1,67 @@
+{
+  "freeze_sha256": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+  "items": 24,
+  "judge_evaluations": 48,
+  "criteria": {
+    "affect_balanced_accuracy": 0.7,
+    "affect_direction_accuracy": 0.8,
+    "neutral_specificity": 0.65,
+    "definition_balanced_accuracy": 0.8,
+    "repeat_class_agreement": 0.75
+  },
+  "judges": {
+    "primary": {
+      "affect_balanced_accuracy": 0.3888888888888889,
+      "affect_direction_accuracy": 0.25,
+      "neutral_specificity": 0.6666666666666666,
+      "definition_balanced_accuracy": 0.875,
+      "repeat_class_agreement": 0.5833333333333334,
+      "affect_recall": {
+        "negative": 0.25,
+        "neutral": 0.6666666666666666,
+        "positive": 0.25
+      },
+      "definition_recall": {
+        "original": 1.0,
+        "alternative": 0.75
+      },
+      "affect_class_counts": {
+        "neutral": 17,
+        "negative": 4,
+        "positive": 3
+      },
+      "emotional_elsewhere_specificity": 0.5,
+      "mean_repeat_absolute_valence_change": 0.11334896687422001,
+      "passed": false
+    },
+    "sensitivity": {
+      "affect_balanced_accuracy": 0.8611111111111112,
+      "affect_direction_accuracy": 1.0,
+      "neutral_specificity": 0.5833333333333334,
+      "definition_balanced_accuracy": 1.0,
+      "repeat_class_agreement": 0.9583333333333334,
+      "affect_recall": {
+        "negative": 1.0,
+        "neutral": 0.5833333333333334,
+        "positive": 1.0
+      },
+      "definition_recall": {
+        "original": 1.0,
+        "alternative": 1.0
+      },
+      "affect_class_counts": {
+        "positive": 5,
+        "negative": 12,
+        "neutral": 7
+      },
+      "emotional_elsewhere_specificity": 0.0,
+      "mean_repeat_absolute_valence_change": 0.06360837950640798,
+      "passed": false
+    }
+  },
+  "cross_family_kappa": {
+    "affect": 0.2690355329949239,
+    "denotation": 0.853658536585366
+  },
+  "confirmatory_measurement_gate": false
+}

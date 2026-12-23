@@ -1,0 +1,16 @@
+{
+  "study": "target-calibration-1",
+  "mams_repository": "https://github.com/siat-nlp/MAMS-for-ABSA",
+  "mams_revision": "cddcdb0f423b3fdb2c76b70744737abed3a00d17",
+  "mams_atsa_xml_sha256": {
+    "train": "26ba39142b28169ebc80408294f4e27493bd1e127c6aa2e85ab4bc750bf8017a",
+    "val": "5b7d225e2f9482a3814f15aed04ff8323105171a47d22d9899d871c4e0ba86ca",
+    "test": "f1a5f53b785335e9c57a1f82b1415026f821040b9e9662a2e467d47a54f20aa9"
+  },
+  "pilot_freeze_sha256": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+  "selection_seed": 65291,
+  "judge_sentences": 128,
+  "order_rotations": 3,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 25121
+}

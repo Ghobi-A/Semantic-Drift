@@ -1,0 +1,61 @@
+{
+  "seed": 46217,
+  "concepts": [
+    {
+      "split": "development", "word": "crane", "nonce": "velmik", "other": "bench",
+      "definitions": ["a tall wading bird", "a machine for lifting loads"],
+      "clues": ["The {w} folded its wings and stood on one leg in shallow water.", "The {w} raised a concrete beam on its cable."],
+      "appraisal": ["Mira dreaded seeing the {s}.", "Mira noted the location of the {s}.", "Mira looked forward to seeing the {s}."],
+      "mixed": "Mira felt both delight and dread at the sight of the {s}."
+    },
+    {
+      "split": "development", "word": "seal", "nonce": "nolved", "other": "lamp",
+      "definitions": ["a flippered marine mammal", "an implement for stamping a mark in wax"],
+      "clues": ["The {w} swam up for air, then rested its flippers on the rocks.", "The {w} left a family crest in the soft wax on a letter."],
+      "appraisal": ["Jess thought the {s} was dreadful.", "Jess recorded the position of the {s}.", "Jess thought the {s} was lovely."],
+      "mixed": "Jess found the {s} lovely in one respect and dreadful in another."
+    },
+    {
+      "split": "development", "word": "clip", "nonce": "zefrin", "other": "cart",
+      "definitions": ["a fastener for keeping papers together", "a short segment of a recording"],
+      "clues": ["The {w} held a stack of loose sheets together by one corner.", "The {w} lasted a few seconds and played on the screen."],
+      "appraisal": ["Taylor could hardly stand the {s}.", "Taylor made an entry for the {s}.", "Taylor was especially fond of the {s}."],
+      "mixed": "Taylor was fond of the {s} but also found it deeply unpleasant."
+    },
+    {
+      "split": "development", "word": "spring", "nonce": "lumvek", "other": "fence",
+      "definitions": ["a coiled elastic piece of metal", "a place where groundwater flows out"],
+      "clues": ["The {w} compressed under pressure and pushed the lever back.", "Water from underground surfaced at the {w} and ran down the bank."],
+      "appraisal": ["Dev had come to dislike the {s}.", "Dev added the {s} to the inventory.", "Dev had come to like the {s}."],
+      "mixed": "Dev found the {s} appealing and off-putting in equal measure."
+    },
+    {
+      "split": "holdout", "word": "bat", "nonce": "durvek", "other": "clock",
+      "definitions": ["a flying mammal", "a sports implement used to hit a ball"],
+      "clues": ["At dusk the {w} flew out of a roost on leathery wings.", "The player swung the {w} by its handle and struck the ball."],
+      "appraisal": ["For Lee, the sight of the {s} was unwelcome.", "Lee made a note mentioning the {s}.", "For Lee, the sight of the {s} was welcome."],
+      "mixed": "To Lee the {s} somehow seemed welcome and unwelcome at the same time."
+    },
+    {
+      "split": "holdout", "word": "mouse", "nonce": "firnol", "other": "poster",
+      "definitions": ["a small rodent", "a handheld computer pointing device"],
+      "clues": ["The {w} twitched its whiskers and slipped into a burrow.", "A button on the {w} selected an icon as the pointer crossed the screen."],
+      "appraisal": ["Ren spoke of the {s} with disgust.", "Ren read the entry for the {s} aloud.", "Ren spoke of the {s} with affection."],
+      "mixed": "Ren described the {s} with both affection and disgust."
+    },
+    {
+      "split": "holdout", "word": "bow", "nonce": "parmun", "other": "notice",
+      "definitions": ["a weapon used to shoot arrows", "a knot with decorative loops"],
+      "clues": ["An arrow rested against the stretched string of the {w}.", "Two loops of ribbon formed the {w} at the top of the parcel."],
+      "appraisal": ["What stood out for Noor was how unpleasant the {s} seemed.", "Noor checked an entry about the {s}.", "What stood out for Noor was how pleasant the {s} seemed."],
+      "mixed": "Noor thought the {s} had equally pleasant and unpleasant associations."
+    },
+    {
+      "split": "holdout", "word": "file", "nonce": "hovril", "other": "rack",
+      "definitions": ["a tool for smoothing a surface", "a folder holding documents"],
+      "clues": ["The fine teeth of the {w} smoothed the rough edge of the metal.", "The {w} contained several pages of correspondence arranged by date."],
+      "appraisal": ["The {s} left Casey feeling repelled.", "Casey recorded a mention of the {s}.", "The {s} left Casey feeling charmed."],
+      "mixed": "The {s} left Casey feeling charmed and repelled at once."
+    }
+  ]
+}

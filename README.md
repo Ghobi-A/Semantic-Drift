@@ -1,12 +1,18 @@
 # Semantic Drift
 
-Three research tracks examine affective connotation and word meaning at different scales.
+**Immediate experimental priority: Connotation Contagion.** Can a one-time affective association attached to a word survive successive independent LLM rewrites, influence the word’s use in a fresh context and leave its original referent intact?
 
-| Track | Evidence and status |
+| Research component | Role |
 | --- | --- |
-| Human transmission | Draft controlled protocol with norming and ethics preparation. No participants have been recruited and no human transmission outcomes have been collected. See the protocol and implementation below. |
-| Computational v0.2 | A separate draft model-only experiment in [PR #4](https://github.com/Ghobi-A/Semantic-Drift/pull/4). |
-| Historical English | An executed, exploratory study on published historical material and existing human annotations. See the [research report](historical/REPORT.md), [reproduction instructions](historical/README.md) and [aggregate results](historical/results/metrics.json). |
+| Connotation Contagion | Primary computational experiment with pulse, post-treatment relays and held-out context probes. Start with the [protocol](protocols/connotation-contagion.md), [prior-work audit](docs/connotation-literature.md), [pilot results](docs/connotation-results.md) and [reproduction guide](docs/connotation-reproduction.md). The [v0.2 archive](protocols/computational-archive.md) records the pivot. |
+| Historical English | Completed measurement audit using published corpora and annotated benchmarks. See the [historical report](historical/REPORT.md) and [reproduction guide](historical/README.md). |
+| Human transmission | Future controlled study of human participants and model-mediated rewriting. The original implementation, norming and ethics materials are below. No human transmission outcomes have been collected. |
+
+## Research motivation
+
+Cultural Valence Reversal describes the possibility that the same words evoke different feelings after different cultural or personal experiences. As a conceptual example, “I feel fantastic” can sound reassuring in an ordinary conversation and unsettling to someone who associates it with *Tara the Android*. The expression can retain its literal meaning as its emotional associations change. This illustration motivates the research and supplies no study observations.
+
+The broader question is whether generative models participate in the formation and transmission of linguistic meaning. Each observer interprets language through an interaction of stimulus, prior associations and immediate context. Repeated transmission may therefore produce trajectories that decay, amplify or converge toward model-dependent attractors. This computational study manipulates prompt exposure and measures the resulting text behaviours. Human cultural and epistemic implications remain questions for separate studies.
 
 ## Human transmission protocol
 
