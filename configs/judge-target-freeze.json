@@ -1,0 +1,26 @@
+{
+  "study": "judge-target-study-1",
+  "sha256": {
+    "protocols/judge-target-study.md": "2eba3158c41d9c498e2e98ad852a2082dd49e0c0738c004cae72a8de95f6c8b0",
+    "configs/judge-target-study.json": "168a7b899e0c53caf257dd72ba58e9298daa216086a89fe47d903ec64b2df75b",
+    "configs/judge-target-unseen.json": "f18b493c9fb7154f1af4d051dc683f22613f9d1ba7d9ca74fa07398e303bdc39",
+    "configs/target-calibration.json": "ffdbd2e6f1b669082ffdc7f29a6f3b8c179671ef05d7936652b7104b73819532",
+    "configs/calibration-materials.json": "72723d289dca78beb14ee4dc41e276e7a58d0956ffde3c99cbf70c59a19d25ea",
+    "configs/contagion-freeze.json": "335302beaa62eb518330cc69709ea34aa1f030ee18c1c6965764e4dd7d00b2a8",
+    "configs/contagion-pilot.json": "be515d3404b7472e5a53c6f506b7ef884ccfccdf304c7451adb973fee7144c23",
+    "configs/judge-target-requirements.txt": "e7bce36cb8cdc4579651503be5926b4db53f0fbe70a2786fc8feff169f2c7a9b",
+    "docs/judge-target-rater-guide.md": "7928156f9ba00b1d4ad31d2a1cce15c1dc1545e80c1711ad619be20c9335be34",
+    "semantic_drift/calibration_mams.py": "e640efb286474fe9560a158cc566935250e56bee120c66d8c4a4c9d55e3fa94c",
+    "semantic_drift/calibration_panel.py": "fcaf644e5d3351ae8c2e1e495837d8a73857d01dd1b3565cc87d1244fe895565",
+    "semantic_drift/contagion.py": "f2043c9311d73711e29ee9575910ca782b3cb22e144ae224b638a94a4e063c26",
+    "semantic_drift/contagion_run.py": "a4195e4dafc917e44b6b0ffe7c47145ae4dce18b15f574d687846a18b399159c",
+    "semantic_drift/local_model.py": "db7002f3c9cbea7684129d9e43f8f37f63dcb2a47e2c8f1c5cff5bc19c3a1f30",
+    "semantic_drift/target_analysis.py": "b115be6f1a2a75b15a76d0b0bd0dd220f562c8ba2a9abdabfcec5bea2f7e20b4",
+    "semantic_drift/target_baselines.py": "c6f02f5c5f638027778f9b106743c704e1b826827c246acca3e9bfed9d88e1fd",
+    "semantic_drift/target_claude.py": "f9f5b678afdb0c8498e9e16abc63e42226f0402a4c3888998ff96aa3523c01ee",
+    "semantic_drift/target_data.py": "6c2a973b74fed134c009b3b3dd5ad2404ba2acf759cd1b68c68efae940932edb",
+    "semantic_drift/target_judges.py": "fb9ab95446699a32c4f68e6686076d3c23e0810d789b5e96eea0df1ede5914d2",
+    "semantic_drift/target_metrics.py": "0b6c6dc7c68b0c5127387fe470316e0e1d588843596eb22b34e2a7649c121ec5",
+    "semantic_drift/target_ratings.py": "bab604dc2acf32d4abcfebb5127b7d3e90afa9fd751997e65aa77addc9b4306a"
+  }
+}

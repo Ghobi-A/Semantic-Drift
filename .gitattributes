@@ -1,0 +1,3 @@
+# Frozen studies compare SHA-256 digests of these files, so line endings must not depend on the platform.
+* text=auto eol=lf
+*.png binary

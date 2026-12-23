@@ -1,0 +1,126 @@
+{
+  "split": "mams-val",
+  "passages": 500,
+  "targets": 1332,
+  "scikit_learn": "1.9.1",
+  "supervised_grid": [
+    {
+      "C": 1,
+      "class_weight": null,
+      "concordance": 0.8141861111111115,
+      "joint_pair_accuracy": 0.5879,
+      "balanced_accuracy": 0.7328276885828692,
+      "direction_accuracy": 0.6762282878411912,
+      "neutral_recall": 0.8460264900662252,
+      "net_spillover": 0.06333717413221951,
+      "net_misattribution": 0.03860633211610136
+    },
+    {
+      "C": 1,
+      "class_weight": "balanced",
+      "concordance": 0.8111444444444448,
+      "joint_pair_accuracy": 0.5970333333333333,
+      "balanced_accuracy": 0.7454777907416232,
+      "direction_accuracy": 0.7142431761786601,
+      "neutral_recall": 0.8079470198675497,
+      "net_spillover": 0.08478563541216572,
+      "net_misattribution": 0.03710047810864736
+    },
+    {
+      "C": 3,
+      "class_weight": null,
+      "concordance": 0.8186861111111114,
+      "joint_pair_accuracy": 0.5939666666666665,
+      "balanced_accuracy": 0.7332669986141467,
+      "direction_accuracy": 0.6801985111662531,
+      "neutral_recall": 0.8394039735099338,
+      "net_spillover": 0.07692400019203995,
+      "net_misattribution": 0.04660618153070059
+    },
+    {
+      "C": 3,
+      "class_weight": "balanced",
+      "concordance": 0.8164777777777782,
+      "joint_pair_accuracy": 0.5956166666666666,
+      "balanced_accuracy": 0.7420144172568868,
+      "direction_accuracy": 0.7098759305210918,
+      "neutral_recall": 0.8062913907284768,
+      "net_spillover": 0.09612799462288157,
+      "net_misattribution": 0.04395211384256295
+    },
+    {
+      "C": 10,
+      "class_weight": null,
+      "concordance": 0.8170194444444449,
+      "joint_pair_accuracy": 0.5889666666666666,
+      "balanced_accuracy": 0.7311362354088268,
+      "direction_accuracy": 0.6811414392059554,
+      "neutral_recall": 0.8311258278145696,
+      "net_spillover": 0.08164098132411542,
+      "net_misattribution": 0.04470504084628994
+    },
+    {
+      "C": 10,
+      "class_weight": "balanced",
+      "concordance": 0.8163527777777781,
+      "joint_pair_accuracy": 0.5972833333333333,
+      "balanced_accuracy": 0.73933451651247,
+      "direction_accuracy": 0.7058560794044665,
+      "neutral_recall": 0.8062913907284768,
+      "net_spillover": 0.08321330836814056,
+      "net_misattribution": 0.04395211384256295
+    }
+  ],
+  "selected": {
+    "C": 3,
+    "class_weight": null
+  },
+  "comparison_baseline": "supervised",
+  "baselines": {
+    "majority": {
+      "concordance": 0.5,
+      "joint_pair_accuracy": 0.0,
+      "balanced_accuracy": 0.3333333333333333,
+      "direction_accuracy": 0.0,
+      "neutral_recall": 1.0,
+      "net_spillover": 0.0,
+      "net_misattribution": 0.0
+    },
+    "sentence_only": {
+      "concordance": 0.5013333333333334,
+      "joint_pair_accuracy": 0.0,
+      "balanced_accuracy": 0.43498753827529735,
+      "direction_accuracy": 0.2625806451612903,
+      "neutral_recall": 0.7798013245033113,
+      "net_spillover": 0.17033943060156514,
+      "net_misattribution": 0.3206716108873245
+    },
+    "target_only": {
+      "concordance": 0.6740888888888892,
+      "joint_pair_accuracy": 0.42346666666666666,
+      "balanced_accuracy": 0.6062484457079629,
+      "direction_accuracy": 0.5178163771712159,
+      "neutral_recall": 0.7831125827814569,
+      "net_spillover": 0.049426280666378615,
+      "net_misattribution": 0.0661258141023228
+    },
+    "lexical_window": {
+      "concordance": 0.7953833333333336,
+      "joint_pair_accuracy": 0.5343,
+      "balanced_accuracy": 0.6899414435881003,
+      "direction_accuracy": 0.6061042183622829,
+      "neutral_recall": 0.8576158940397351,
+      "net_spillover": 0.05075855778001825,
+      "net_misattribution": 0.019952565598765196
+    },
+    "supervised": {
+      "concordance": 0.8186861111111114,
+      "joint_pair_accuracy": 0.5939666666666665,
+      "balanced_accuracy": 0.7332669986141467,
+      "direction_accuracy": 0.6801985111662531,
+      "neutral_recall": 0.8394039735099338,
+      "net_spillover": 0.07692400019203995,
+      "net_misattribution": 0.04660618153070059
+    }
+  }
+}
