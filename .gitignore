@@ -8,3 +8,7 @@ __pycache__/
 data/private/
 data/participants/
 results/unreviewed/
+
+# Historical corpora, downloaded model files and restricted intermediate data
+/historical/inputs/
+/historical/private/
