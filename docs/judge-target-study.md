@@ -50,7 +50,7 @@ python -m semantic_drift.target_baselines predict --source mams-test --data data
 python -m semantic_drift.target_baselines predict --source unseen --data data/computational/judge-target --out data/computational/judge-target/runs
 ```
 
-Stop and restart at any time: finished calls are kept and not repeated. The test split needs 16,032 short calls. At the pilot's speed (1,682 calls in 14.3 minutes) that is a little over two hours. Add `--prompt original` to run only the primary prompt first, which takes half as long.
+Stop and restart at any time: finished calls are kept and not repeated. The test split needs 16,032 short calls. In a 10-sentence validation trial on 4 CPU threads, the speed implied about 3 hours 15 minutes in total. Add `--prompt original` to run only the primary prompt first, about 1 hour 25 minutes at that speed.
 
 ## Rate the passages
 
@@ -97,8 +97,8 @@ python -m semantic_drift.target_precision --data data/computational/judge-target
 | Item | Licence | How it was checked |
 | --- | --- | --- |
 | MAMS, revision `cddcdb0` | Apache 2.0 | `LICENSE` read at the pinned revision, and all three XML checksums matched, 22 December 2026 |
-| SmolLM2 1.7B Instruct GGUF, revision `2d4a76a` | Apache 2.0 | Licence tag on the publisher's model page, seen in search results, 22 December 2026 |
-| Qwen2.5 1.5B Instruct GGUF, revision `91cad51` | Apache 2.0 | As recorded by the pilot. Not checked again |
+| SmolLM2 1.7B Instruct GGUF, revision `2d4a76a` | Apache 2.0 | Licence tag and file SHA-256 read from the publisher's repository at the pinned revision, 23 December 2026 |
+| Qwen2.5 1.5B Instruct GGUF, revision `91cad51` | Apache 2.0 | Licence tag and file SHA-256 read from the publisher's repository at the pinned revision, 23 December 2026 |
 | Unseen passages | MIT, with this repository | Written for the study |
 
 ## Optional: Claude judges (paid)
