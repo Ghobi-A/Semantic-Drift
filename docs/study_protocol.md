@@ -28,6 +28,8 @@ Exactly what constitutes a "generation" and "washout" is implemented in `semanti
 
 ## 3. Stimuli
 
+> **Open problem, 24 December 2026.** The candidate concepts below are abstract practices. [Lana and Kuperman (2024)](https://doi.org/10.1080/15475441.2023.2246438) found that feeling transferred to new words for concrete things and not for abstract ones. Do not pay for the norming survey until this is resolved. This study also waits for the [reader study](../protocols/reader-study.md).
+
 Use approximately 8–12 novel, pronounceable lexical forms paired with clear but affectively ambiguous concepts. Example *candidate*, **not pretested or approved**: `mavren` = "a practice of pausing before responding to someone's request." Its valence might vary while its referent remains identifiable.
 
 Pretest stimuli independently for baseline neutrality and denotational agreement. Choose explicit, preregistered acceptance rules and document dropped stimuli. Rotate form-to-concept mapping within each arm using `allocate_chains`; a complete counterbalance requires a multiple of the item count in each condition. Randomise display order separately at the UI level.
