@@ -9,6 +9,24 @@
 | Historical English | Completed measurement audit using published corpora and annotated benchmarks. See the [historical report](historical/REPORT.md) and [reproduction guide](historical/README.md). |
 | Human transmission | Future controlled study of human participants and model-mediated rewriting. The original implementation, norming and ethics materials are below. No human transmission outcomes have been collected. |
 
+## What the pilot established
+
+**The main hypothesis remains open.** The [pilot](docs/connotation-results.md) found two separate problems. Improving the judge alone would leave the second one unresolved.
+
+| Question | Observation | What to check next |
+| --- | --- | --- |
+| Did the score track the target word? | SmolLM2 scored 38.9% balanced accuracy on affect and 87.5% on definition. Qwen scored 86.1% on affect but classified zero of four neutral targets correctly when the emotion concerned something else. | On matched passages, vary the target’s tone while holding the surrounding tone fixed, then reverse those roles. Compare each contrast to blinded human ratings. Four distractor cases flag a risk but cannot estimate its frequency reliably. |
+| Could the transfer test measure a change? | Only 91 of 171 comparison probes and 155 of 171 target probes met the one-occurrence rule. Of those 155, 137 shared a non-target four-token span with an earlier passage. No complete primary comparison survived at generation nine. | Pilot the prompts on development words. Track paired completion and copying by arm and generation. A missing pair supplies no estimate of transfer. |
+
+### Before a new confirmation run
+
+1. Keep the [frozen judge study](protocols/judge-target-study.md) intact. Restaurant reviews test target selection. A pass there cannot validate associations learned for novel words.
+2. Use the [calibration design](protocols/target-calibration.md) to compare target sensitivity and context spillover separately on real and invented words. Account for repeated raters and concept families. Check preservation of meaning against a human-calibrated equivalence margin.
+3. Before opening the authored holdout, record the minimum acceptable target response, maximum context effect, precision requirements and paired completion and copying limits. Choose them from development data and the smallest meaningful effect. Keep the holdout sealed during prompt revision.
+4. If either measurement or completion fails, report that failure. Treat the main effect as unresolved even if a subset of successful chains looks promising.
+
+These are review recommendations. They leave the registered analyses and thresholds unchanged.
+
 ## Research motivation
 
 Cultural Valence Reversal describes the possibility that the same words evoke different feelings after different cultural or personal experiences. As a conceptual example, “I feel fantastic” can sound reassuring in an ordinary conversation and unsettling to someone who associates it with *Tara the Android*. The expression can retain its literal meaning as its emotional associations change. This illustration motivates the research and supplies no study observations.
