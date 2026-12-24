@@ -1,94 +1,64 @@
 # Semantic Drift
 
-**Immediate experimental priority: Connotation Contagion.** Can a one-time affective association attached to a word survive successive independent LLM rewrites, influence the word’s use in a fresh context and leave its original referent intact?
+**When AI edits the text through which people meet a word, does the word come to feel different, and does that last?**
 
-| Research component | Role |
-| --- | --- |
-| Connotation Contagion | Primary computational experiment with pulse, post-treatment relays and held-out context probes. Start with the [protocol](protocols/connotation-contagion.md), [prior-work audit](docs/connotation-literature.md), [pilot results](docs/connotation-results.md) and [reproduction guide](docs/connotation-reproduction.md). The [v0.2 archive](protocols/computational-archive.md) records the pivot. |
-| Judge validation | Registered study of whether language-model judges score the target they are asked about or absorb nearby sentiment, checked against human labels. Design and code are ready, results are pending. Start with the [protocol](protocols/judge-target-study.md) and the [run guide](docs/judge-target-study.md). |
-| Historical English | Completed measurement audit using published corpora and annotated benchmarks. See the [historical report](historical/REPORT.md) and [reproduction guide](historical/README.md). |
-| Human transmission | Future controlled study of human participants and model-mediated rewriting. The original implementation, norming and ethics materials are below. No human transmission outcomes have been collected. |
+A word can keep its meaning and still feel different to two people, because they met it in different circumstances. "I feel fantastic" is reassuring to most people and unsettling to someone who knows *Tara the Android*. This is cultural valence reversal. The wider idea, observer-conditioned semantics, is that meaning depends on the reader's history as well as the text. If AI now shapes what people read, it may be shaping that history too.
 
-## Research motivation
+That is a motivation and not a finding. **No human data have been collected in this repository.**
 
-Cultural Valence Reversal describes the possibility that the same words evoke different feelings after different cultural or personal experiences. As a conceptual example, “I feel fantastic” can sound reassuring in an ordinary conversation and unsettling to someone who associates it with *Tara the Android*. The expression can retain its literal meaning as its emotional associations change. This illustration motivates the research and supplies no study observations.
+## Where the work stands
 
-The broader question is whether generative models participate in the formation and transmission of linguistic meaning. Each observer interprets language through an interaction of stimulus, prior associations and immediate context. Repeated transmission may therefore produce trajectories that decay, amplify or converge toward model-dependent attractors. This computational study manipulates prompt exposure and measures the resulting text behaviours. Human cultural and epistemic implications remain questions for separate studies.
+| Part | Question | Status |
+| --- | --- | --- |
+| **[Reader study](protocols/reader-study.md)** | Does AI editing mute the feeling a word picks up from what people read? | **Main study.** Draft with [materials](docs/reader-study-materials.md) and a power simulation. Needs ethics review |
+| [Transmission study](docs/study_protocol.md) | Does an AI-made change in feeling pass from person to person after the AI is gone? | Draft. Waits for the reader study |
+| [Judge validation](protocols/judge-target-study.md) | Can language models score the feeling towards one thing without absorbing the mood around it? | Registered and ready to [run](docs/judge-target-study.md). A study of tools: it does not hold up the reader study |
+| [Connotation Contagion](protocols/connotation-contagion.md) | Does a feeling survive a chain of AI rewrites? | [Pilot](docs/connotation-results.md) finished, paused. Its measures failed their checks, and it has no human observer |
+| [Historical English](historical/REPORT.md) | Can past changes in feeling be told apart from changes in meaning? | Audit finished |
 
-## Human transmission protocol
+## What has been learned so far
 
-Can LLM rewriting change how human participants evaluate a novel word, and does that effect persist after the model is removed from a transmission chain?
+- **Change is much harder to measure than level.** Historical methods ranked how words felt in the 1830s moderately well (correlations of 0.39 to 0.44) but tracked change only weakly (0.07 to 0.20, with intervals that include zero). Claims that AI is *speeding up* drift cannot be tested with them.
+- **Small language models confuse a word with its surroundings.** When the emotion in a passage concerned something else, the two pilot judges recognised a neutral target in 2 of 4 and 0 of 4 cases. People will therefore rate the outcome in the reader study.
+- **The AI-only pilot could not answer its main question.** It ended with no complete comparisons on the transfer measure.
 
-## Research question
+## Reader study in brief
 
-In controlled iterated-learning chains, does adding a fixed LLM rewriting step change the *affective connotation* of a novel lexical item relative to human-only transmission, while its *denotation* is approximately preserved? Does any difference persist through two subsequent human-only generations?
+People learn made-up names for household objects. Human writers put each word in warm or cold passages, and each passage is then edited once by a person and once by AI, with the same instruction. Readers see one version, chosen at random, and rate the word itself in a neutral sentence straight away and a week later. If AI editing mutes feeling, the gap between warm and cold words will be smaller after AI editing than after human editing.
 
-The original observer-conditioned semantics proposal is the theoretical motivation, not an already validated causal explanation of historical language change. The principal empirical target is much narrower.
+A cheap first stage checks whether AI editing changes the passages at all. The larger second stage goes ahead only if it does.
 
-## Conditions and generation convention
+```bash
+python -m semantic_drift.reader_study readers --out data/private/reader-allocation.csv
+```
 
-Both arms start from identical generation-zero (`g0`) vignette seeds. One human participant supplies a valence rating, a denotation paraphrase, a confidence rating and a newly written vignette in each generation `g1`–`g6`.
+```bash
+python -m semantic_drift.reader_study precision --out results/reader-study/precision.json
+```
 
-- **Human-only:** each `g1`–`g6` participant receives the previous text *without* an LLM step.
-- **Human editor (active control):** a separately recruited human editor performs the same type of clarity/fluency rewrite on incoming edges to g1–g4; no editor on g5–g6.
-- **LLM-mediated:** exactly four edges are mediated: `g0→g1`, `g1→g2`, `g2→g3`, and `g3→g4`.
-- **Washout:** `g4→g5` and `g5→g6` transmit human text *without* an LLM step in both arms.
+The first command needs only Python. The second, a simulation, also needs `numpy` and `scipy`.
 
-Both editor arms use the **same pinned instruction** (SHA-256-verified in the core protocol). Token-normalised Levenshtein edit magnitude is recorded for each incoming edge and evaluated descriptively, not included automatically as a post-treatment primary covariate. Human editors should be drawn from the same eligible participant pool with separate roles and no same-chain collisions.
+## Limits on what can be claimed
 
-The model's operation is a fixed, versioned rewriting instruction intended to improve clarity while preserving intended meaning and the exact target word. Sentiment preservation must **not** be explicitly requested. An LLM rewrite is **not** a substitute for a human observation.
+1. A result would describe the effect of one AI editing step under the tested conditions. It would not show that AI has changed English.
+2. AI output is never a substitute for a human rating.
+3. Model versions, prompts and settings are fixed and recorded, and failed calls are kept.
+4. Ethics review, consent, data protection and preregistration come before any recruitment. See the [ethics route](docs/ethics_route.md).
+5. Results are published whichever way they fall.
 
-## Start here
-
-- [Protocol draft](docs/study_protocol.md) — hypotheses, estimands, controls and open decisions
-- [Data dictionary](docs/data_dictionary.md) — auditable records and data governance
-- [Implementation](semantic_drift/protocol.py) — strict, immutable six-generation chain transition
-- [Balanced randomisation](semantic_drift/randomization.py) — deterministic chain assignments and counterbalanced nonce forms
-- [Example dry run](examples/dry_run.py) — *synthetic only*, never research evidence
-
-Run the dependency-free tests:
+## Tests
 
 ```bash
 python -m unittest discover -s tests -v
-python -m examples.dry_run
 ```
 
-Requires Python 3.11+. No provider API keys or recruited participants are needed for the core tests. The dry run uses identity rewrites to exercise provenance and washout boundaries; it cannot estimate semantic or connotational drift.
+Requires Python 3.11 or later. No API key, model or participant is needed. Tests of the reader-study analysis are skipped if `numpy` and `scipy` are missing.
 
-## Scientific boundaries
+## Other documents
 
-1. **Unit of independent replication:** transmission chain. The proposed three-arm design includes a human-editor active control to isolate differences between editing protocols. Multiple words judged by one participant are correlated repeated measures.
-2. **Main outcomes:** human valence ratings; independent, blinded human ratings of denotational fidelity. Embedding-based scores are supplementary diagnostics.
-3. **Primary contrast (draft):** LLM editor minus human editor at generation 4; compare generation 4 and generation 6 contrasts for washout attenuation. The human-only arm is an unedited drift baseline.
-4. **Model versioning:** do not silently substitute model versions, prompts, decoding parameters, or failed provider calls.
-5. **Causal scope:** a controlled result would establish an effect of the *specified rewriting intervention under the tested conditions*, not that LLMs caused societal semantic change.
-6. **Human research:** secure ethics/data-protection review, consent and a registered analysis plan **before** collecting confirmatory participant data.
-
-## Exploratory stimulus norming (not yet launched)
-
-The draft includes **20 candidate concepts** and a **40-slot balanced incomplete-block design** (10 items per participant; 20 observations per concept). These are prospective allocations, **not collected observations**. See [the norming instrument](docs/norming_survey.md) and [candidate inventory](norming/candidates.csv).
-
-```bash
-python -m norming.export_assignments --out norming_assignments.csv
-python -m norming.preview --slot 1 --out norming-preview.html
-# Open norming-preview.html locally; this does not submit to a server.
-# After approved human data collection only:
-python -m norming.summary path/to/approved_responses.csv
-```
-
-Apply the fixed pilot screening rules in [the norming protocol](docs/norming_survey.md): 20 valid ratings, reject if the 95% CI excludes 0 or |mean| > 0.5, plus at least 90% adjudicated denotation agreement and 85% initial two-rater agreement. Passing is **not proof of neutrality**; independent validation remains required.
-
-Do not use the offline preview as a live Prolific questionnaire; it only exports local files. Study launch requires approved consent/privacy materials, persistent capture, stable Prolific session mapping and a completion redirect.
-
-## Roadmap
-
-- [x] Define deterministic three-arm chain/washout invariants, provenance schema and tests
-- [x] Document first protocol and candidate analysis plan
-- [ ] Screen the 20 candidate concepts using frozen valence / blinded denotation criteria, then independently validate 8–12 retained concepts
-- [ ] Implement a privacy-conscious participant interface, backed by durable storage and blinded independent ratings
-- [ ] Integrate and pin one LLM rewriting provider with complete request/response logs
-- [ ] Pilot measurement reliability and chain-level variance; simulation-based sample-size determination
-- [ ] Ethics approval / data protection and preregistration
-- [ ] Recruit, run and analyse the confirmatory experiment
+- [Literature and novelty audit](docs/connotation-literature.md) and [decision log](docs/connotation-decisions.md)
+- Transmission study: [data dictionary](docs/data_dictionary.md), [chain code](semantic_drift/protocol.py), [allocation](semantic_drift/randomization.py), [synthetic dry run](examples/dry_run.py)
+- [Norming survey](docs/norming_survey.md) for the transmission study's 20 candidate words, not launched
+- [Reproducing the pilot](docs/connotation-reproduction.md), [reproducing the historical audit](historical/README.md) and the [v0.2 archive](protocols/computational-archive.md)
 
 MIT licence. Contributions must not fabricate observations or exaggerate empirical conclusions.
