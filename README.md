@@ -92,3 +92,12 @@ Do not use the offline preview as a live Prolific questionnaire; it only exports
 - [ ] Recruit, run and analyse the confirmatory experiment
 
 MIT licence. Contributions must not fabricate observations or exaggerate empirical conclusions.
+
+## Run the precision simulation from an installed package
+
+Install with `python -m pip install '.[analysis]'`, then run
+`semantic-drift-analysis precision --out precision.json` from any directory.
+The simulation uses seed 5157 and 4,000 draws per scenario. It uses synthetic
+inputs and requires no participant data or model credentials. The results
+describe design assumptions. Use `semantic-drift-analysis --help` to see
+the analysis stages that require local study files.
