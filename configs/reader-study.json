@@ -1,0 +1,35 @@
+{
+  "study": "reader-study-draft-1",
+  "status": "Draft. Not preregistered, not approved, no data collected.",
+  "seed": 20261224,
+  "words": [
+    {"word": "plosket", "definition": "a shallow clay dish kept by a front door for holding keys"},
+    {"word": "drovick", "definition": "a row of wooden pegs on a hallway wall for hanging coats"},
+    {"word": "fintrel", "definition": "a narrow metal tray placed under a window to catch rainwater"},
+    {"word": "hovask", "definition": "a cloth cover that goes over a radio when it is not in use"},
+    {"word": "vombel", "definition": "a short-handled brush for cleaning the gaps between floor tiles"},
+    {"word": "brastok", "definition": "a three-legged stool for working close to the ground"},
+    {"word": "norvet", "definition": "a glass jar with a metal lid for storing buttons"},
+    {"word": "tamvick", "definition": "a wicker basket with two halves for sorting laundry"},
+    {"word": "skelvo", "definition": "a small hand bell for calling people in from another room"},
+    {"word": "glenvet", "definition": "a low wooden gate that closes off the bottom of a staircase"},
+    {"word": "pelsk", "definition": "a paper lampshade that folds flat"},
+    {"word": "jesvin", "definition": "a thick woollen wrap worn around the shoulders indoors"},
+    {"word": "slimbet", "definition": "a long-handled spoon for reaching the bottom of tall jars"},
+    {"word": "hendrel", "definition": "a canvas bag that hangs inside the frame of a bicycle"},
+    {"word": "quorvin", "definition": "a wooden box with a sliding lid for storing letters"},
+    {"word": "murnip", "definition": "a flat cushion that is tied to a kitchen chair"}
+  ],
+  "tones": ["cold", "warm"],
+  "sources_per_word_and_tone": 2,
+  "passages_per_packet": 3,
+  "scale": {"minimum": 0, "neutral": 50, "maximum": 100},
+  "stage_1": {
+    "raters": 48,
+    "versions": ["original", "human", "ai"],
+    "go_if": {"human_edited_tone_gap_at_least": 30, "ai_flattening_share_at_least": 0.3333}
+  },
+  "stage_2": {"readers": 200, "versions": ["human", "ai"], "return_after_days": [6, 9]},
+  "alpha": 0.05,
+  "primary_tests_in_order": ["flattening_now", "flattening_after_a_week"]
+}
